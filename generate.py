@@ -385,7 +385,7 @@ def write_guide(path: Path, channels: list[dict], guide: dict) -> dict:
 
 
 CACHE_DIR: Path | None = None
-CACHE_TTL = 7 * 24 * 3600
+CACHE_TTL = 6 * 3600  # re-fetch On Demand pages after 6 hours so renamed tapes reach Roku the same day
 
 
 def set_cache_dir(path: Path | None) -> None:
@@ -906,6 +906,8 @@ def main() -> int:
     parser.add_argument("--vod-max-age-hours", type=float, default=24.0)
     parser.add_argument("--vod-from-cache", action="store_true", help="build On Demand only from cached pages, no new API calls")
     args = parser.parse_args()
+    # On Demand older than 6 hours is rebuilt (the workflow asks for 24); keeps renamed tapes current.
+    args.vod_max_age_hours = min(args.vod_max_age_hours, 6.0)
 
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
