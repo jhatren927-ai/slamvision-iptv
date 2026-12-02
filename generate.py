@@ -19,7 +19,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
@@ -306,7 +306,31 @@ def write_live_m3u(path: Path, channels: list[dict], now_map: dict[str, dict | N
     return {"playable": playable, "missing": missing, "total_channels": len(channels)}
 
 
-def write_guide(path: Path, channels: list[dict], guide: dict) -> dict:
+def fill_live_gap(slots: list[dict], now: dict | None) -> list[dict]:
+    """Fill a gap before the guide starts using the actual stream and playback offset."""
+    if not now:
+        return slots
+    observed = parse_iso(now.get("server_time"))
+    url, program, offset = current_stream(now)
+    if not observed or not url or not program or offset is None:
+        return slots
+    first_start = parse_iso(slots[0].get("start")) if slots else None
+    if slots and (not first_start or first_start <= observed):
+        return slots
+    try:
+        duration = float(program.get("duration") or 0)
+        if not 0 <= offset < duration:
+            return slots
+        start = observed - timedelta(seconds=offset)
+        stop = start + timedelta(seconds=duration)
+    except (ValueError, TypeError, OverflowError):
+        return slots
+    if first_start:
+        stop = min(stop, first_start)
+    return [{"start": start.isoformat(), "end": stop.isoformat(), "program": program}, *slots]
+
+
+def write_guide(path: Path, channels: list[dict], guide: dict, now_map: dict | None = None) -> dict:
     rows = guide.get("rows") or []
     row_by_id = {}
     for row in rows:
@@ -341,7 +365,7 @@ def write_guide(path: Path, channels: list[dict], guide: dict) -> dict:
     for ch in channels:
         cid = str(ch["id"])
         row = row_by_id.get(cid) or {}
-        for slot in row.get("slots") or []:
+        for slot in fill_live_gap(row.get("slots") or [], (now_map or {}).get(cid)):
             if not isinstance(slot, dict):
                 continue
             start = xmltv_ts(slot.get("start"))
@@ -959,7 +983,7 @@ def main() -> int:
     vod_path = out / "slamvision-ondemand.m3u"
 
     live_stats = write_live_m3u(live_path, channels, now_map)
-    guide_stats = write_guide(guide_path, channels, guide)
+    guide_stats = write_guide(guide_path, channels, guide, now_map)
     log(f"Live: {live_stats['playable']}/{live_stats['total_channels']} playable")
     if live_stats["missing"]:
         log("  no stream for: " + ", ".join(live_stats["missing"][:20]))
