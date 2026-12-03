@@ -273,7 +273,7 @@ def write_live_m3u(path: Path, channels: list[dict], now_map: dict[str, dict | N
         "#EXTENC:UTF-8",
         "#PLAYLIST:SlamVision",
         "# SlamVision IPTV beta. Live URLs are the tape currently scheduled on each channel.",
-        "# Playback starts at the beginning of that tape, not mid-show. Playlist refreshes every 30 minutes.",
+        "# Playback starts at the beginning of that tape, not mid-show. Playlist refreshes about every 15 minutes.",
     ]
     playable = 0
     missing: list[str] = []
@@ -330,6 +330,32 @@ def fill_live_gap(slots: list[dict], now: dict | None) -> list[dict]:
     return [{"start": start.isoformat(), "end": stop.isoformat(), "program": program}, *slots]
 
 
+# The site API will only give us ~12 hours of real listings (24 returns 422, and there is no
+# "start" parameter). Apps that read guide.xml (the Roku beta app especially) go blank the moment
+# the file runs out, and GitHub's scheduled runs can be many hours late. So after the last real
+# listing on each channel we add plain placeholder blocks out to this horizon. They are titled
+# with the channel name, and carry a 1 s <length> so the Roku app treats them as "stand by"
+# rather than trying to play a tape from them.
+GUIDE_HORIZON_HOURS = int(os.environ.get("GUIDE_HORIZON_HOURS", "48"))
+FILLER_BLOCK_HOURS = int(os.environ.get("GUIDE_FILLER_BLOCK_HOURS", "12"))
+
+
+def filler_slots(
+    name: str, last_end: datetime | None, floor: datetime, horizon: datetime, off_air: bool = False
+) -> list[tuple[datetime, datetime, str, str]]:
+    """Placeholder (start, stop, title, sub-title) blocks from last_end (or floor) to horizon."""
+    t = max(last_end, floor) if last_end else floor
+    out: list[tuple[datetime, datetime, str, str]] = []
+    step = timedelta(hours=FILLER_BLOCK_HOURS)
+    title = "Off the air" if off_air else name
+    sub = "No tapes on this channel right now" if off_air else "Schedule updating"
+    while t < horizon:
+        stop = min(t + step, horizon)
+        out.append((t, stop, title, sub))
+        t = stop
+    return out
+
+
 def write_guide(path: Path, channels: list[dict], guide: dict, now_map: dict | None = None) -> dict:
     rows = guide.get("rows") or []
     row_by_id = {}
@@ -362,9 +388,14 @@ def write_guide(path: Path, channels: list[dict], guide: dict, now_map: dict | N
 
     programmes = 0
     skipped = 0
+    fillers = 0
+    base = parse_iso(guide.get("server_time")) or datetime.now(timezone.utc)
+    floor = base.replace(minute=0, second=0, microsecond=0)
+    horizon = floor + timedelta(hours=GUIDE_HORIZON_HOURS)
     for ch in channels:
         cid = str(ch["id"])
         row = row_by_id.get(cid) or {}
+        last_end: datetime | None = None
         for slot in fill_live_gap(row.get("slots") or [], (now_map or {}).get(cid)):
             if not isinstance(slot, dict):
                 continue
@@ -393,18 +424,42 @@ def write_guide(path: Path, channels: list[dict], guide: dict, now_map: dict | N
                 ln = ET.SubElement(pel, "length", {"units": "seconds"})
                 ln.text = str(int(round(dur)))
             programmes += 1
+            end_dt = parse_iso(slot.get("end"))
+            if end_dt and (last_end is None or end_dt > last_end):
+                last_end = end_dt
+        for f_start, f_stop, f_title, f_sub in filler_slots(
+            display_name(ch), last_end, floor, horizon, off_air=last_end is None
+        ):
+            pel = ET.SubElement(
+                tv,
+                "programme",
+                {
+                    "start": f_start.strftime("%Y%m%d%H%M%S +0000"),
+                    "stop": f_stop.strftime("%Y%m%d%H%M%S +0000"),
+                    "channel": cid,
+                },
+            )
+            ET.SubElement(pel, "title", {"lang": "en"}).text = f_title
+            ET.SubElement(pel, "sub-title", {"lang": "en"}).text = f_sub
+            ET.SubElement(pel, "length", {"units": "seconds"}).text = "1"
+            programmes += 1
+            fillers += 1
 
     xml_bytes = ET.tostring(tv, encoding="utf-8", xml_declaration=True)
     # ElementTree doesn't add a DOCTYPE; the declaration plus utf-8 is enough for players.
     path.write_bytes(xml_bytes + b"\n")
     return {
         "programmes": programmes,
+        "filler_programmes": fillers,
+        "real_programmes": programmes - fillers,
+        "covers_until": horizon.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "skipped": skipped,
         "window_start": guide.get("window_start"),
         "window_end": guide.get("window_end"),
         "server_time": guide.get("server_time"),
         "hours": 12,
-        "hours_note": "The site API caps /api/guide at 12 hours (24 returns 422).",
+        "hours_note": "The site API caps /api/guide at 12 hours (24 returns 422). "
+        f"Real listings run ~12 h; placeholders extend every channel to {GUIDE_HORIZON_HOURS} h.",
     }
 
 
@@ -902,7 +957,7 @@ def write_index(path: Path, meta: dict) -> None:
     <p>Updated: {xml_esc(updated)}</p>
     <p>Live playlist ({meta.get("live_channels", "?")} channels):</p>
     <pre>{xml_esc(live_url)}</pre>
-    <p>TV guide (next 12 hours):</p>
+    <p>TV guide (next 12 hours of real listings, then placeholders to 48 hours):</p>
     <pre>{xml_esc(guide_url)}</pre>
     <p>On Demand library ({xml_esc(str(vod_entries))} titles in {xml_esc(str(vod_cats))} shelves):</p>
     <pre>{xml_esc(vod_url)}</pre>

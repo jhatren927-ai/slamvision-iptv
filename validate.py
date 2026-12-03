@@ -12,6 +12,7 @@ import sys
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -122,6 +123,52 @@ def parse_xmltv(path: Path) -> tuple[set[str], int, list[str]]:
     return chanset, programmes, issues
 
 
+def check_coverage(path: Path, hours: float, now: datetime | None = None, at: list[float] | None = None) -> list[str]:
+    """Every channel must have back-to-back listings from `now` to now+`hours`.
+
+    Also checks the file as it would look if it were still being served `at` hours from now
+    (a late refresh): each channel must still have a listing airing then.
+    """
+    now = now or datetime.now(timezone.utc)
+    root = ET.parse(path).getroot()
+    fmt = "%Y%m%d%H%M%S %z"
+    by_ch: dict[str, list[tuple[datetime, datetime]]] = {}
+    for p in root.findall("programme"):
+        try:
+            a = datetime.strptime(p.get("start", ""), fmt)
+            b = datetime.strptime(p.get("stop", ""), fmt)
+        except ValueError:
+            continue
+        by_ch.setdefault(p.get("channel", ""), []).append((a, b))
+    issues: list[str] = []
+    end = now + timedelta(hours=hours)
+    for ch in root.findall("channel"):
+        cid = ch.get("id", "")
+        spans = sorted(by_ch.get(cid, []))
+        if not spans:
+            issues.append(f"{cid}: no listings at all")
+            continue
+        t = None
+        for a, b in spans:
+            if b <= now:
+                continue
+            if t is None:
+                if a > now + timedelta(seconds=5):
+                    issues.append(f"{cid}: nothing airing now (first listing starts {a:%H:%M}Z)")
+                    break
+            elif a - t > timedelta(seconds=5):
+                issues.append(f"{cid}: gap {t:%d %H:%M}Z to {a:%d %H:%M}Z")
+                break
+            t = max(t, b) if t else b
+        if t is None or t < end:
+            issues.append(f"{cid}: listings end at {t:%d %H:%M}Z, before {end:%d %H:%M}Z" if t else f"{cid}: all listings are in the past")
+        for h in at or []:
+            probe = now + timedelta(hours=h)
+            if not any(a <= probe < b for a, b in spans):
+                issues.append(f"{cid}: nothing airing {h:g} h from now")
+    return issues
+
+
 def head_check(url: str, timeout: int = 25) -> dict:
     req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": UA, "Accept": "*/*"})
     try:
@@ -222,6 +269,8 @@ def main() -> int:
     p.add_argument("--head-live", type=int, default=10)
     p.add_argument("--head-vod", type=int, default=10)
     p.add_argument("--probe", type=int, default=3, help="ffprobe this many live and VOD urls")
+    p.add_argument("--min-coverage-hours", type=float, default=36.0,
+                   help="fail if any channel's listings stop or have gaps before now+N hours (0 = skip)")
     args = p.parse_args()
     d = Path(args.dir)
     live_path = d / "slamvision.m3u"
@@ -231,6 +280,8 @@ def main() -> int:
     issues: list[str] = []
     guide_channels, programmes, gissues = parse_xmltv(guide_path)
     issues.extend(gissues)
+    if args.min_coverage_hours > 0:
+        issues.extend(check_coverage(guide_path, args.min_coverage_hours, at=[12, 24, 30]))
     header, live = parse_m3u(live_path)
     issues.extend(validate_live(header, live, guide_channels))
     vod: list[dict] = []
