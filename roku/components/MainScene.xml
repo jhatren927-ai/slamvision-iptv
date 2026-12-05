@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component name="MainScene" extends="Scene">
+    <script type="text/brightscript" uri="pkg:/source/utils.brs"/>
+    <script type="text/brightscript" uri="pkg:/source/parse.brs"/>
+    <script type="text/brightscript" uri="pkg:/source/ondemand.brs"/>
+    <script type="text/brightscript" uri="pkg:/components/MainScene.brs"/>
+    <script type="text/brightscript" uri="pkg:/components/Live.brs"/>
+    <script type="text/brightscript" uri="pkg:/components/Guide.brs"/>
+    <script type="text/brightscript" uri="pkg:/components/Catalog.brs"/>
+    <script type="text/brightscript" uri="pkg:/components/Bookmarks.brs"/>
+    <script type="text/brightscript" uri="pkg:/components/Confirm.brs"/>
+    <script type="text/brightscript" uri="pkg:/components/Search.brs"/>
+    <interface>
+        <field id="launchArgs" type="assocarray" alwaysNotify="true" onChange="onLaunchArgs"/>
+        <field id="inputArgs" type="assocarray" alwaysNotify="true" onChange="onInputArgs"/>
+        <field id="lowMemory" type="boolean" alwaysNotify="true" onChange="onLowMemory"/>
+        <field id="appExit" type="boolean" alwaysNotify="true" value="false"/>
+    </interface>
+    <children>
+        <Rectangle id="bg" width="1920" height="1080" color="0x0A0E18FF"/>
+
+        <!-- Cable grid guide. All of its nodes are created once in GuideInit()
+             (Guide.brs) from the layout constants in m.G. The Video node sits
+             above this group so it can play in the guide's picture window. -->
+        <Group id="guide" visible="false">
+            <Rectangle width="1920" height="1080" color="0x0A0E18FF"/>
+            <Group id="gGrid"/>
+            <Poster width="1920" height="1080" opacity="0.6" uri="pkg:/images/scanlines.png"/>
+        </Group>
+
+        <Video id="video" width="1920" height="1080" enableUI="false"/>
+
+        <Group id="static" visible="false">
+            <Poster id="st1" width="1920" height="1080" uri="pkg:/images/static1.png"/>
+            <Poster id="st2" width="1920" height="1080" uri="pkg:/images/static2.png" visible="false"/>
+            <Poster id="st3" width="1920" height="1080" uri="pkg:/images/static3.png" visible="false"/>
+            <Label id="stLabel" translation="[0,0]" width="1920" height="1080" horizAlign="center" vertAlign="center" color="0xFACC15FF" text="TUNING..."/>
+        </Group>
+
+        <!-- Channel banner -->
+        <Group id="banner" visible="false">
+            <Rectangle translation="[60,800]" width="1800" height="220" color="0x081030EE"/>
+            <Rectangle translation="[60,800]" width="1800" height="4" color="0xFACC15FF"/>
+            <Label id="bNum" translation="[80,816]" width="200" height="180" horizAlign="center" vertAlign="center" color="0xFACC15FF"/>
+            <Label id="bChan" translation="[300,816]" width="1100" color="0xFACC15FF"/>
+            <Label id="bClock" translation="[1440,816]" width="400" horizAlign="right" color="0x8FD3FFFF"/>
+            <Label id="bTitle" translation="[300,864]" width="1540" height="72" color="0xFFFFFFFF"/>
+            <Label id="bMeta" translation="[300,936]" width="1100" color="0x9FB3D9FF"/>
+            <Label id="bHint" translation="[1000,936]" width="840" horizAlign="right" color="0x8FD3FFFF" text="OK: GUIDE &amp; ON DEMAND"/>
+            <Rectangle id="bTrack" translation="[300,990]" width="1540" height="8" color="0x1A2744FF"/>
+            <Rectangle id="bProgress" translation="[300,990]" width="1" height="8" color="0xFACC15FF"/>
+        </Group>
+
+        <!-- Digit overlay -->
+        <Label id="digits" translation="[0,80]" width="1920" horizAlign="center" color="0xFACC15FF" visible="false" text=""/>
+
+        <!-- On Demand (same safe area as the guide: 96..1824 x 54..1026).
+             Section tabs, then one RowList with a row per shelf. A row is
+             label + gap + card tall, so labels never land on the row above. -->
+        <Group id="catalog" visible="false">
+            <Rectangle width="1920" height="1080" color="0x0A0E18FF"/>
+            <Label id="cLogo" translation="[96,46]" width="330" height="60" text="SLAMVISION" color="0xFACC15FF"/>
+            <Label id="cSub" translation="[324,64]" width="300" height="36" text="ON DEMAND" color="0x8FD3FFFF"/>
+            <Label id="cHint" translation="[700,46]" width="1124" height="60" horizAlign="right" vertAlign="center" color="0x8FD3FFFF" text="OK  PLAY      PLAY  START OVER      *  SECTIONS &amp; SEARCH      BACK  LIVE TV"/>
+            <Label id="cTitle" translation="[96,112]" width="1728" height="66" color="0xFFFFFFFF"/>
+            <Label id="cMeta" translation="[96,182]" width="1728" height="40" color="0xFACC15FF"/>
+            <Label id="cDir" translation="[96,226]" width="1728" height="38" color="0x8FD3FFFF"/>
+            <Group id="cTabs" translation="[96,284]"/>
+            <Group id="cClip" clippingRect="[0,352,1824,668]">
+                <RowList id="rowList"
+                    translation="[96,366]"
+                    itemComponentName="PosterItem"
+                    numRows="2"
+                    itemSize="[1728,264]"
+                    rowItemSize="[[360,200]]"
+                    rowItemSpacing="[[24,0]]"
+                    itemSpacing="[0,36]"
+                    showRowLabel="[true]"
+                    showRowCounter="[false]"
+                    rowLabelOffset="[[0,12]]"
+                    rowLabelColor="0xFACC15FF"
+                    rowFocusAnimationStyle="floatingFocus"
+                    vertFocusAnimationStyle="fixedFocus"
+                    drawFocusFeedback="false"/>
+            </Group>
+            <Label id="cLoading" translation="[96,620]" width="1728" height="120" wrap="true" maxLines="2" horizAlign="center" vertAlign="center" color="0x8FD3FFFF" text="LOADING THE TAPE LIBRARY..."/>
+            <Poster width="1920" height="1080" opacity="0.6" uri="pkg:/images/scanlines.png"/>
+        </Group>
+
+        <!-- Search Archive.org & Watch: results grid (On Demand › SEARCH...) -->
+        <Group id="search" visible="false">
+            <Rectangle width="1920" height="1080" color="0x0A0E18FF"/>
+            <Label id="sLogo" translation="[96,46]" width="330" height="60" text="SLAMVISION" color="0xFACC15FF"/>
+            <Label id="sSub" translation="[324,64]" width="400" height="36" text="SEARCH ARCHIVE.ORG" color="0x8FD3FFFF"/>
+            <Label id="sHint" translation="[700,46]" width="1124" height="60" horizAlign="right" vertAlign="center" color="0x8FD3FFFF" text="OK  OPEN      *  NEW SEARCH      BACK  ON DEMAND"/>
+            <Label id="sTitle" translation="[96,112]" width="1728" height="66" color="0xFFFFFFFF"/>
+            <Label id="sStatus" translation="[96,520]" width="1728" height="120" wrap="true" maxLines="2" horizAlign="center" vertAlign="center" color="0x8FD3FFFF"/>
+            <MarkupGrid id="sGrid"
+                translation="[96,200]"
+                itemComponentName="SearchItem"
+                numColumns="5"
+                numRows="2"
+                itemSize="[320,360]"
+                itemSpacing="[32,40]"
+                vertFocusAnimationStyle="fixedFocusWrap"
+                drawFocusFeedback="false"/>
+            <Poster width="1920" height="1080" opacity="0.6" uri="pkg:/images/scanlines.png"/>
+        </Group>
+
+        <!-- Search: one title (poster, about, seasons, episodes, Play) -->
+        <Group id="sDetails" visible="false">
+            <Rectangle width="1920" height="1080" color="0x0A0E18FF"/>
+            <Label id="dHint" translation="[700,46]" width="1124" height="60" horizAlign="right" vertAlign="center" color="0x8FD3FFFF"/>
+            <Poster id="dPoster" translation="[96,120]" width="400" height="300" loadDisplayMode="scaleToFit"/>
+            <Label id="dTitle" translation="[540,110]" width="1284" height="120" wrap="true" maxLines="2" color="0xFFFFFFFF"/>
+            <Label id="dMeta" translation="[540,236]" width="1284" height="40" color="0xFACC15FF"/>
+            <Label id="dSyn" translation="[540,286]" width="1284" height="210" wrap="true" maxLines="5" color="0xCBD5E1FF"/>
+            <Label id="dCant" translation="[540,560]" width="1284" height="60" color="0x9FB3D9FF" visible="false"/>
+            <LabelList id="dSeasons" translation="[96,560]" itemSize="[400,60]" numRows="7" color="0x9FB3D9FF" focusedColor="0x0A0E18FF" focusBitmapBlendColor="0xFACC15FF" visible="false"/>
+            <LabelList id="dEps" translation="[540,560]" itemSize="[1284,60]" numRows="7" color="0xFFFFFFFF" focusedColor="0x0A0E18FF" focusBitmapBlendColor="0xFACC15FF" visible="false"/>
+            <Poster width="1920" height="1080" opacity="0.6" uri="pkg:/images/scanlines.png"/>
+        </Group>
+
+        <!-- Messages (NO SIGNAL, STAND BY, errors) -->
+        <Group id="message" visible="false">
+            <Rectangle translation="[460,400]" width="1000" height="260" color="0x081030F2"/>
+            <Rectangle translation="[460,400]" width="1000" height="4" color="0xFACC15FF"/>
+            <Label id="msgTitle" translation="[460,430]" width="1000" horizAlign="center" color="0xFACC15FF"/>
+            <Label id="msgBody" translation="[490,510]" width="940" height="120" wrap="true" maxLines="3" horizAlign="center" color="0xFFFFFFFF"/>
+        </Group>
+
+        <!-- Back on live TV: On Demand, Search, keep watching, or leave -->
+        <Group id="confirm" visible="false">
+            <Rectangle width="1920" height="1080" color="0x00000099"/>
+            <Rectangle translation="[400,360]" width="1120" height="340" color="0x081030FF"/>
+            <Rectangle translation="[400,360]" width="1120" height="4" color="0xFACC15FF"/>
+            <Label id="cfTitle" translation="[400,400]" width="1120" horizAlign="center" color="0xFACC15FF" text="WHERE TO?"/>
+            <Rectangle id="cfOdBg" translation="[440,530]" width="250" height="70" color="0xFACC15FF"/>
+            <Label id="cfOd" translation="[440,530]" width="250" height="70" horizAlign="center" vertAlign="center" color="0x001144FF" text="ON DEMAND"/>
+            <Rectangle id="cfSearchBg" translation="[700,530]" width="250" height="70" color="0x1A2744FF"/>
+            <Label id="cfSearch" translation="[700,530]" width="250" height="70" horizAlign="center" vertAlign="center" color="0xFACC15FF" text="SEARCH"/>
+            <Rectangle id="cfKeepBg" translation="[960,530]" width="270" height="70" color="0x1A2744FF"/>
+            <Label id="cfKeep" translation="[960,530]" width="270" height="70" horizAlign="center" vertAlign="center" color="0xFACC15FF" text="KEEP WATCHING"/>
+            <Rectangle id="cfExitBg" translation="[1240,530]" width="240" height="70" color="0x1A2744FF"/>
+            <Label id="cfExit" translation="[1240,530]" width="240" height="70" horizAlign="center" vertAlign="center" color="0xFACC15FF" text="LEAVE"/>
+            <Label id="cfHint" translation="[400,630]" width="1120" horizAlign="center" color="0x8FD3FFFF" text="LEFT / RIGHT  TO CHOOSE     OK  TO CONFIRM     BACK  KEEP WATCHING"/>
+        </Group>
+
+        <!-- Boot screen -->
+        <Group id="loading" visible="true">
+            <Poster width="1920" height="1080" uri="pkg:/images/splash_fhd.png"/>
+            <Label id="loadLabel" translation="[0,1000]" width="1920" horizAlign="center" color="0xFACC15FF" text="TUNING IN..."/>
+        </Group>
+
+        <Timer id="bannerTimer" duration="5" repeat="false"/>
+        <Timer id="flipTimer" duration="0.7" repeat="false"/>
+        <Timer id="tuneTimer" duration="150" repeat="false"/>
+        <Timer id="msgTimer" duration="3" repeat="false"/>
+        <Timer id="staticTimer" duration="0.08" repeat="true"/>
+        <Timer id="refreshTimer" duration="300" repeat="true"/>
+        <Timer id="endTimer" duration="30" repeat="false"/>
+        <Timer id="digitTimer" duration="1.2" repeat="false"/>
+        <Timer id="launchTimer" duration="8" repeat="false"/>
+        <Timer id="guideTick" duration="30" repeat="true"/>
+        <Timer id="odSettle" duration="0.3" repeat="false"/>
+    </children>
+</component>

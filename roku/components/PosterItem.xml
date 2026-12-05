@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component name="PosterItem" extends="Group">
+    <script type="text/brightscript" uri="pkg:/components/PosterItem.brs"/>
+    <script type="text/brightscript" uri="pkg:/source/utils.brs"/>
+    <interface>
+        <field id="itemContent" type="node" onChange="onContent"/>
+        <field id="focusPercent" type="float" onChange="onFocus"/>
+        <field id="rowListHasFocus" type="boolean" onChange="onFocus"/>
+    </interface>
+    <children>
+        <Rectangle id="frame" width="360" height="200" color="0x121A2EFF"/>
+        <Rectangle id="accent" width="8" height="200" color="0xFACC15FF"/>
+        <Label id="title" translation="[24,14]" width="316" height="132" wrap="true" maxLines="3" lineSpacing="0" color="0xFFFFFFFF"/>
+        <Label id="meta" translation="[24,158]" width="316" height="32" color="0x9FB3D9FF"/>
+    </children>
+</component>

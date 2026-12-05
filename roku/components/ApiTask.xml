@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component name="ApiTask" extends="Task">
+    <script type="text/brightscript" uri="pkg:/components/ApiTask.brs"/>
+    <script type="text/brightscript" uri="pkg:/components/HttpGet.brs"/>
+    <script type="text/brightscript" uri="pkg:/source/utils.brs"/>
+    <script type="text/brightscript" uri="pkg:/source/parse.brs"/>
+    <interface>
+        <field id="kind" type="string"/>
+        <field id="url" type="string"/>
+        <field id="response" type="assocarray"/>
+    </interface>
+</component>

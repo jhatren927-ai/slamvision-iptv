@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One Archive.org result: poster, title, year / length, "CAN'T PLAY HERE" when it won't play. -->
+<component name="SearchItem" extends="Group">
+    <script type="text/brightscript" uri="pkg:/components/SearchItem.brs"/>
+    <script type="text/brightscript" uri="pkg:/source/utils.brs"/>
+    <interface>
+        <field id="itemContent" type="node" onChange="onContent"/>
+        <field id="focusPercent" type="float" onChange="onFocus"/>
+        <field id="gridHasFocus" type="boolean" onChange="onFocus"/>
+    </interface>
+    <children>
+        <Rectangle id="frame" width="320" height="360" color="0x121A2EFF"/>
+        <Poster id="poster" translation="[8,8]" width="304" height="228" loadDisplayMode="scaleToZoom"/>
+        <Rectangle id="cant" translation="[8,196]" width="304" height="40" color="0x000000DD" visible="false"/>
+        <Label id="cantLbl" translation="[8,196]" width="304" height="40" horizAlign="center" vertAlign="center" color="0xCBD5E1FF" text="CAN'T PLAY HERE" visible="false"/>
+        <Label id="eps" translation="[16,16]" width="200" height="34" color="0xFACC15FF" visible="false"/>
+        <Rectangle id="airsBg" translation="[160,14]" width="146" height="34" color="0x0A0E18DD" visible="false"/>
+        <Label id="airs" translation="[160,14]" width="146" height="34" horizAlign="center" vertAlign="center" color="0x8FD3FFFF" visible="false"/>
+        <Label id="title" translation="[14,244]" width="292" height="80" wrap="true" maxLines="2" lineSpacing="0" color="0xFFFFFFFF"/>
+        <Label id="meta" translation="[14,322]" width="292" height="30" color="0x9FB3D9FF"/>
+        <Rectangle id="ring" width="320" height="6" translation="[0,354]" color="0xFACC15FF" visible="false"/>
+    </children>
+</component>
