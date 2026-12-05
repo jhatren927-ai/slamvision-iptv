@@ -53,7 +53,7 @@ function HandleConfirmKey(k as String) as Boolean
             OpenCatalog()
         else if pick = 1
             OpenCatalog()
-            OpenSearchKeyboard()
+            OpenSearchScreen()
         else if pick = 3
             DLog("exit requested")
             m.top.appExit = true

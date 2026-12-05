@@ -128,8 +128,10 @@ function CatalogKey(k as String) as Boolean
             OdJumpToSection(m.od.tab - 1)
         else if k = "right" and m.od.tab < n - 1
             OdJumpToSection(m.od.tab + 1)
-        else if k = "ok" and OdTabSection(m.od.tab) < 0
-            OpenSearchKeyboard()  ' the SEARCH... tab
+        else if k = "ok" and OdTabSection(m.od.tab) = -1
+            OpenSearchScreen()  ' the SEARCH... tab
+        else if k = "ok" and OdTabSection(m.od.tab) = -2
+            ShowSavedScreen()   ' the WATCH LATER tab
         else if k = "down" or k = "ok" or k = "options"
             m.od.tabFocus = false
             if OdTabSection(m.od.tab) < 0 then m.od.tab = 0
@@ -154,28 +156,30 @@ function CatalogKey(k as String) as Boolean
     return false
 end function
 
-' Tabs = the feed's sections with SEARCH... as the 2nd entry.
+'' Tabs = the feed's sections with SEARCH... as the 2nd entry and WATCH LATER as the 3rd.
 function OdTabCount() as Integer
     n = m.od.sections.Count()
     if n = 0 then return 0
-    return n + 1
+    return n + 2
 end function
 
-' Tab -> section index, or -1 for the SEARCH... tab.
+' Tab -> section index, or -1 for the SEARCH... tab, -2 for WATCH LATER.
 function OdTabSection(i as Integer) as Integer
     if i = 1 then return -1
+    if i = 2 then return -2
     if i = 0 then return 0
-    return i - 1
+    return i - 2
 end function
 
 function OdSectionTab(si as Integer) as Integer
     if si = 0 then return 0
-    return si + 1
+    return si + 2
 end function
 
 function OdTabTitle(i as Integer) as String
     si = OdTabSection(i)
-    if si < 0 then return "SEARCH" + Chr(8230)
+    if si = -1 then return "SEARCH" + Chr(8230)
+    if si = -2 then return "WATCH LATER"
     return UCase(m.od.sections[si].title)
 end function
 
@@ -456,10 +460,16 @@ sub UpdateCatDetails()
         tDir.text = ""
         return
     end if
-    if m.od.tabFocus and OdTabSection(m.od.tab) < 0
+    if m.od.tabFocus and OdTabSection(m.od.tab) = -1
         tTitle.text = "SEARCH ARCHIVE.ORG"
         tMeta.text = "ANY WRESTLER, PROMOTION OR SHOW ON ARCHIVE.ORG"
-        tDir.text = "OK  TYPE OR SAY WHAT YOU WANT" + sep + "LEFT / RIGHT  SECTIONS"
+        tDir.text = "OK  TYPE, SAY IT OR PICK A STARTER SEARCH" + sep + "LEFT / RIGHT  SECTIONS"
+        return
+    end if
+    if m.od.tabFocus and OdTabSection(m.od.tab) = -2
+        tTitle.text = "WATCH LATER"
+        tMeta.text = StrI(WlAll().Count()).Trim() + " ARCHIVE.ORG TITLES SAVED ON THIS ROKU"
+        tDir.text = "OK  OPEN THEM" + sep + "LEFT / RIGHT  SECTIONS"
         return
     end if
     if m.od.tabFocus and OdTabSection(m.od.tab) < m.od.sections.Count()

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One starter search ("WCW NITRO") above the Archive.org results. -->
+<component name="ChipItem" extends="Group">
+    <script type="text/brightscript" uri="pkg:/components/ChipItem.brs"/>
+    <script type="text/brightscript" uri="pkg:/source/utils.brs"/>
+    <interface>
+        <field id="itemContent" type="node" onChange="onContent"/>
+        <field id="focusPercent" type="float" onChange="onFocus"/>
+        <field id="gridHasFocus" type="boolean" onChange="onFocus"/>
+    </interface>
+    <children>
+        <Rectangle id="bg" width="270" height="56" color="0x121A2EFF"/>
+        <Label id="lbl" width="270" height="56" horizAlign="center" vertAlign="center" color="0xFFFFFFFF"/>
+    </children>
+</component>

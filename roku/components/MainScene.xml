@@ -92,11 +92,20 @@
             <Rectangle width="1920" height="1080" color="0x0A0E18FF"/>
             <Label id="sLogo" translation="[96,46]" width="330" height="60" text="SLAMVISION" color="0xFACC15FF"/>
             <Label id="sSub" translation="[324,64]" width="400" height="36" text="SEARCH ARCHIVE.ORG" color="0x8FD3FFFF"/>
-            <Label id="sHint" translation="[700,46]" width="1124" height="60" horizAlign="right" vertAlign="center" color="0x8FD3FFFF" text="OK  OPEN      *  NEW SEARCH      BACK  ON DEMAND"/>
-            <Label id="sTitle" translation="[96,112]" width="1728" height="66" color="0xFFFFFFFF"/>
+            <Label id="sHint" translation="[700,46]" width="1124" height="60" horizAlign="right" vertAlign="center" color="0x8FD3FFFF" text="OK  OPEN      UP  STARTER SEARCHES      *  NEW SEARCH      BACK  ON DEMAND"/>
+            <!-- starter searches: TYPE OR SAY IT, then the site's list (WCW NITRO, 1985 WRESTLING ...) -->
+            <MarkupGrid id="sChips"
+                translation="[96,108]"
+                itemComponentName="ChipItem"
+                numColumns="6"
+                numRows="1"
+                itemSize="[270,56]"
+                itemSpacing="[12,0]"
+                drawFocusFeedback="false"/>
+            <Label id="sTitle" translation="[96,172]" width="1728" height="60" color="0xFFFFFFFF"/>
             <Label id="sStatus" translation="[96,520]" width="1728" height="120" wrap="true" maxLines="2" horizAlign="center" vertAlign="center" color="0x8FD3FFFF"/>
             <MarkupGrid id="sGrid"
-                translation="[96,200]"
+                translation="[96,240]"
                 itemComponentName="SearchItem"
                 numColumns="5"
                 numRows="2"

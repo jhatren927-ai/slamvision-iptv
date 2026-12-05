@@ -34,6 +34,18 @@ sub SearchRun()
                 return
             end if
             m.top.response = { ok: true, kind: kind, error: "", item: data }
+        else if kind = "shortcuts" or kind = "version"
+            ' starter searches, or the "new version available" file (Roku block)
+            url = ApiBase() + "/api/archive/shortcuts"
+            if kind = "version" then url = ApiBase() + "/slamvision-version.json"
+            res = HttpGetOnce(url)
+            data = invalid
+            if res.ok then data = ParseJson(res.body)
+            if not IsAA(data)
+                m.top.response = { ok: false, kind: kind, error: "no answer" }
+                return
+            end if
+            m.top.response = { ok: true, kind: kind, error: "", data: data }
         else
             m.top.response = { ok: false, kind: kind, error: "Unknown request" }
         end if
