@@ -1,0 +1,415 @@
+#EXTM3U url-tvg="https://jhatren927-ai.github.io/slamvision-iptv/guide.xml" x-tvg-url="https://jhatren927-ai.github.io/slamvision-iptv/guide.xml"
+#EXTENC:UTF-8
+#PLAYLIST:SlamVision
+# SlamVision IPTV beta. Live URLs are the tape currently scheduled on each channel.
+# Playback starts at the beginning of that tape, not mid-show. Playlist refreshes about every 15 minutes.
+#EXTINF:-1 tvg-id="yr-1975" tvg-name="Wrestling in 1975" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="1" group-title="Eras",Wrestling in 1975
+https://archive.org/download/11.12-antonio-inoki-vs.-bill-robinson-njpw-toukon-series-ii-1975-day-41/11.12%20Antonio%20Inoki%20vs.%20Bill%20Robinson%20NJPW%20Toukon%20Series%20II%201975%20Day%2041.ia.mp4
+#EXTINF:-1 tvg-id="yr-1976" tvg-name="Wrestling in 1976" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="2" group-title="Eras",Wrestling in 1976
+https://archive.org/download/24.07-bill-robinson-vs.-giant-baba-ajpw-summer-action-series-1976-day-20/07.10%20Andre%20The%20Giant%20vs.%20Antonio%20Inoki%20NJPW%20Toukon%20Series%201976%20Day%2030.mp4
+#EXTINF:-1 tvg-id="yr-1977" tvg-name="Wrestling in 1977" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="3" group-title="Eras",Wrestling in 1977
+https://archive.org/download/06.12-bill-robinson-horst-hoffman-vs.-dory-funk-jr.-terry-funk-ajpw-world-open-t/01.07%20Harley%20Race%20vs.%20Terry%20Funk%20Houston%20Wrestling.ia.mp4
+#EXTINF:-1 tvg-id="yr-1978" tvg-name="Wrestling in 1978" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="4" group-title="Eras",Wrestling in 1978
+https://archive.org/download/07.27-antonio-inoki-vs.-bob-backlund-njpw-summer-fight-series-1978-day-27/08.28%20Bob%20Backlund%20vs.%20Ivan%20Koloff%20WWWF%20on%20MSG%20Network.ia.mp4
+#EXTINF:-1 tvg-id="yr-1979" tvg-name="Wrestling in 1979" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="5" group-title="Eras",Wrestling in 1979
+https://archive.org/download/06.15-hiro-matsuda-masa-saito-vs.-riki-choshu-seiji-sakaguchi-nwa-hollywood/08.31%20Bruiser%20Brody%20vs.%20Nick%20Bockwinkel%20Houston%20Wrestling.ia.mp4
+#EXTINF:-1 tvg-id="yr-1980" tvg-name="Wrestling in 1980" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="6" group-title="Eras",Wrestling in 1980
+https://archive.org/download/05.27-bob-backlund-vs.-dusty-rhodes-njpw-3rd-madison-square-garden-series-day-28/08.02%20Buddy%20Rose%20%26%20Ed%20Wiskoski%20vs.%20Rick%20Martel%20%26%20Roddy%20Piper%20PNW.ia.mp4
+#EXTINF:-1 tvg-id="yr-1981" tvg-name="Wrestling in 1981" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="7" group-title="Eras",Wrestling in 1981
+https://archive.org/download/04.23-antonio-inoki-vs.-stan-hansen-njpw-wwf-big-fight-series-ii-day-17/04.30%20Dory%20Funk%20Jr.%20vs.%20Terry%20Funk%20AJPW%20International%20Champion%20Series%201981%20Day%207.mp4
+#EXTINF:-1 tvg-id="yr-1982" tvg-name="Wrestling in 1982" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="8" group-title="Eras",Wrestling in 1982
+https://archive.org/download/02.04-jumbo-tsuruta-vs.-nick-bockwinkel-ajpw-new-year-giant-series-1982-day-29/08.01%20Harley%20Race%20vs.%20Jumbo%20Tsuruta%20AJPW%20Summer%20Action%20Series%201982%20Day%2024.ia.mp4
+#EXTINF:-1 tvg-id="yr-1983" tvg-name="Wrestling in 1983" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="9" group-title="Eras",Wrestling in 1983
+https://archive.org/download/11.29-dory-funk-jr.-giant-baba-vs.-genichiro-tenryu-jumbo-tsuruta-ajpw-real-worl/06.06%20Bill%20Dundee%20vs.%20Jerry%20Lawler%20CWA.mp4
+#EXTINF:-1 tvg-id="yr-1984" tvg-name="Wrestling in 1984" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="10" group-title="Eras",Wrestling in 1984
+https://archive.org/download/03.17-ric-flair-vs.-ricky-steamboat-macw-boogie-jam-1984/11.28%20Dory%20Funk%20Jr.%20%26%20Terry%20Funk%20vs.%20Genichiro%20Tenryu%20%26%20Jumbo%20Tsuruta%20AJPW%20Real%20World%20Tag%20League%201984%20Day%206.mp4
+#EXTINF:-1 tvg-id="year-1985" tvg-name="Wrestling in 1985" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/year-1985.png" tvg-chno="11" group-title="Eras",Wrestling in 1985
+https://archive.org/download/flair-vs-martel-10-21-85/ChoshuSaitoKhanvsJumboTenryuIshikawa1-24-85.mp4
+#EXTINF:-1 tvg-id="year-1986" tvg-name="Wrestling in 1986" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/year-1986.png" tvg-chno="12" group-title="Eras",Wrestling in 1986
+https://archive.org/download/njpw-treasured-new-japan-vs-uwf-1986-1988/1986.12.10-NJPW-%2786%20Japan%20Cup%20Tag%20League%20Official%20Battle-Antonio%20Inoki%2C%20Yoshiaki%20Fujiwara%20VS%20Akira%20Maeda%2C%20Osamu%20Kido.mp4
+#EXTINF:-1 tvg-id="year-1987" tvg-name="Wrestling in 1987" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/year-1987.png" tvg-chno="13" group-title="Eras",Wrestling in 1987
+https://archive.org/download/njpw-treasured-new-japan-vs-uwf-1986-1988/1987.09.01-NJPW-IWGP%20Tag%20Championship%20Match-Akira%20Maeda%2C%20Nobuhiko%20Takada%20%28C-V3%29%20VS%20Yoshiaki%20Fujiwara%2C%20Kazuo%20Yamazaki.mp4
+#EXTINF:-1 tvg-id="year-1988" tvg-name="Wrestling in 1988" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/year-1988.png" tvg-chno="14" group-title="Eras",Wrestling in 1988
+https://archive.org/download/1980-08-23-bill-dundee-vs.-tommy-rich-cwa-championship-wrestling/1988-06-27%20Jerry%20Lawler%20%28c%29%20vs.%20Kerry%20Von%20Erich%20%28c%29%20%5BAWA%20%2B%20CWA%20World%20Heavyweight%20Championship%5D%20%28CWA%20%40%20Memphis%29.ia.mp4
+#EXTINF:-1 tvg-id="year-1989" tvg-name="Wrestling in 1989" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/year-1989.png" tvg-chno="15" group-title="Eras",Wrestling in 1989
+https://archive.org/download/revolution-vs-olympians-12-6-89/1989-04-20JumbovsTenryu.mp4
+#EXTINF:-1 tvg-id="year-1990" tvg-name="Wrestling in 1990" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/year-1990.png" tvg-chno="16" group-title="Eras",Wrestling in 1990
+https://archive.org/download/njpw-crush-the-super-heavy-burning-wave-series-wrestling-scramble-wpw/1990.05.24a-NJPW-WPW-OP-5.26OA-Masa%20Saito%2C%20Shinya%20Hashimoto%2C%20Koji%20Kitao%20VS%20Big%20Van%20Vader%2C%20Crusher%20Bam%20Bam%20Bigelow%2C%20Steve%20Williams.mp4
+#EXTINF:-1 tvg-id="year-1991" tvg-name="Wrestling in 1991" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/year-1991.png" tvg-chno="17" group-title="Eras",Wrestling in 1991
+https://archive.org/download/uwf-international-strongest-legend-vol-1-and-2-1991-1996/2002.09.17-UWFI-U.W.F.%20International%20Strongest%20Legend%20Vol.%201%201991-1994/1991.09.26-UWFI-Sapporo%20Nakajima%20Sports%20Center-Nobuhiko%20Takada%20VS%20Bob%20Backlund%20%28debut%29.mp4
+#EXTINF:-1 tvg-id="year-1992" tvg-name="Wrestling in 1992" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/year-1992.png" tvg-chno="18" group-title="Eras",Wrestling in 1992
+https://archive.org/download/1992-super-warrior-in-yokohama-arena-part-1-and-2/1992.03.01e-NJPW-IWGP%20Tag%20Championship%20Match-Keiji%20Muto%2C%20Hiroshi%20Hase%20%28C-V3%29%20VS%20Big%20Van%20Vader%2C%20Crusher%20Bam%20Bam%20Bigelow.mp4
+#EXTINF:-1 tvg-id="year-1993" tvg-name="Wrestling in 1993" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/year-1993.png" tvg-chno="19" group-title="Eras",Wrestling in 1993
+https://archive.org/download/naoki-sano-vs-kiyoshi-tamura-uwfi-5-6-93/VaderVsYamazaki8-13-93.mp4
+#EXTINF:-1 tvg-id="year-1994" tvg-name="Wrestling in 1994" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/year-1994.png" tvg-chno="20" group-title="Eras",Wrestling in 1994
+https://archive.org/download/01.24-etsuko-mita-mima-shimoda-vs.-manami-toyota-toshiyo-yamada-ajw-ota-ward-champion-legend/01.27%20Ric%20Flair%20%26%20Sting%20vs.%20Rick%20Rude%20%26%20Vader%20WCW%20Clash%20Of%20The%20Champions%20%2326.mp4
+#EXTINF:-1 tvg-id="year-1995" tvg-name="Wrestling in 1995" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/year-1995.png" tvg-chno="21" group-title="Eras",Wrestling in 1995
+https://archive.org/download/01.08-cactus-jack-vs.-terry-funk-iwa-japan-new-year-95-tag-6/07.24%20Mitsuharu%20Misawa%20vs.%20Toshiaki%20Kawada%20AJPW%20Summer%20Action%20Series%201995%20-%20Tag%2018.ia.mp4
+#EXTINF:-1 tvg-id="year-1996" tvg-name="Wrestling in 1996" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/year-1996.png" tvg-chno="22" group-title="Eras",Wrestling in 1996
+https://archive.org/download/the-1990s-pwi-won-moty/1996.06.07%20WON%20MOTY%20Mitsuharu%20Misawa%20and%20Jun%20Akiyama%20%28c.%29%20vs.%20Steve%20Williams%20and%20Johnny%20Ace%20for%20AJPW%20World%20Tag%20Team%20Championship%20AJPW%20Super%20Power%20Series%20Day%2015.ia.mp4
+#EXTINF:-1 tvg-id="year-1997" tvg-name="Wrestling in 1997" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/year-1997.png" tvg-chno="23" group-title="Eras",Wrestling in 1997
+https://archive.org/download/classic-joshi-collections/Megumi%20Kudo%20vs.%20Shark%20Tsuchiya%201997.mp4
+#EXTINF:-1 tvg-id="year-1998" tvg-name="Wrestling in 1998" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/year-1998.png" tvg-chno="24" group-title="Eras",Wrestling in 1998
+https://archive.org/download/fmwvs-bat-bat-5-5-99/GannosukeVsHayabusa4-30-98.mp4
+#EXTINF:-1 tvg-id="year-1999" tvg-name="Wrestling in 1999" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/year-1999.png" tvg-chno="25" group-title="Eras",Wrestling in 1999
+https://archive.org/download/1999.06.11-misawa-vs-kobashi/KobashiVsAwesome9-4-99.mp4
+#EXTINF:-1 tvg-id="year-2000" tvg-name="Wrestling in 2000" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/year-2000.png" tvg-chno="26" group-title="Eras",Wrestling in 2000
+https://archive.org/download/inoki_bom_ba_ye_2000_gaora_replay/2000.12.31m-Antonio%20Inoki%20Presents%20Dream%20Match%20Part%208-Nobuhiko%20Takada%2C%20Keiji%20Muto%20VS%20Ken%20Shamrock%2C%20Don%20Frye.mp4
+#EXTINF:-1 tvg-id="year-2001" tvg-name="Wrestling in 2001" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/year-2001.png" tvg-chno="27" group-title="Eras",Wrestling in 2001
+https://archive.org/download/sternness-vs-wave-8-15-01/AkiyamaShigaMorishimavsRikioOgawaMarufuji3-18-01.mp4
+#EXTINF:-1 tvg-id="year-2002" tvg-name="Wrestling in 2002" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="28" group-title="Eras",Wrestling in 2002
+https://archive.org/download/the-worlds-1st-fighting-spirit-dvd-vol-1/2002.07.20j-NJPW-G1%20Special%20Tag%20Match%20A%20Block%20VS%20B%20Block-Masahiro%20Chono%20%26%20Osamu%20Nishimura%20VS%20Hiroyoshi%20Tenzan%20%26%20Yoshihiro%20Takayama.mp4
+#EXTINF:-1 tvg-id="year-2003" tvg-name="Wrestling in 2003" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="29" group-title="Eras",Wrestling in 2003
+https://archive.org/download/2003.09.12-kobashi-vs-nagata/BurningVsSternness11-16-03.mp4
+#EXTINF:-1 tvg-id="year-2004" tvg-name="Wrestling in 2004" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="30" group-title="Eras",Wrestling in 2004
+https://archive.org/download/04-07-10-noahtokyo-dome-part-2withcommentary/MisawaVsTaue8-1-04.mp4
+#EXTINF:-1 tvg-id="year-2005" tvg-name="Wrestling in 2005" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="31" group-title="Eras",Wrestling in 2005
+https://archive.org/download/bjw-2005.12.11/BJW%20-%202005.12.11.ia.mp4
+#EXTINF:-1 tvg-id="year-2006" tvg-name="Wrestling in 2006" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="32" group-title="Eras",Wrestling in 2006
+https://archive.org/download/bjw-2006.09.23.-part-1/BJW%20-%202006.09.23.Part1.ia.mp4
+#EXTINF:-1 tvg-id="year-2007" tvg-name="Wrestling in 2007" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="33" group-title="Eras",Wrestling in 2007
+https://archive.org/download/bjw-2007.02.26/BJW%20-%202007.02.26.ia.mp4
+#EXTINF:-1 tvg-id="year-2008" tvg-name="Wrestling in 2008" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="34" group-title="Eras",Wrestling in 2008
+https://archive.org/download/bjw.-2008.02.19_202604/BJW.2008.02.19.ia.mp4
+#EXTINF:-1 tvg-id="year-2009" tvg-name="Wrestling in 2009" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="35" group-title="Eras",Wrestling in 2009
+https://archive.org/download/4-13-07-tanahashi-vs-nagata/TanahashiVsNakamura2-15-09.mp4
+#EXTINF:-1 tvg-id="year-2010" tvg-name="Wrestling in 2010" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="36" group-title="Eras",Wrestling in 2010
+https://archive.org/download/best-of-dream-mma-part-2/2010.03.22%20Josh%20Barnett%20%2827-5%29%20vs.%20Siala-Mou%20Siliga%20%283-1%29%20%5BDREAM.13%5D.mp4
+#EXTINF:-1 tvg-id="raw-93" tvg-name="1993 RAW" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="37" group-title="Eras",1993 RAW
+https://archive.org/download/01.02-jun-akiyama-vs.-steve-williams-ajpw-new-year-giant-series-1993-tag-1/09.13%20Jacques%20%26%20Pierre%20vs.%20Rick%20Steiner%20%26%20Scott%20Steiner%20WWF%20Monday%20Night%20RAW%20%2331.mp4
+#EXTINF:-1 tvg-id="raw-94" tvg-name="1994 RAW" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="38" group-title="Eras",1994 RAW
+https://archive.org/download/WAR-1994/1994-11-07.ia.mp4
+#EXTINF:-1 tvg-id="nitro-95" tvg-name="1995 Nitro" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="39" group-title="Eras",1995 Nitro
+https://archive.org/download/ORTIN-1995/1995-10-02.ia.mp4
+#EXTINF:-1 tvg-id="raw-95" tvg-name="1995 RAW" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="40" group-title="Eras",1995 RAW
+https://archive.org/download/WAR-1995/1995-01-23.ia.mp4
+#EXTINF:-1 tvg-id="nitro-96" tvg-name="1996 Nitro" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="41" group-title="Eras",1996 Nitro
+https://archive.org/download/ORTIN-1996/1996-05-27.ia.mp4
+#EXTINF:-1 tvg-id="raw-96" tvg-name="1996 RAW" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="42" group-title="Eras",1996 RAW
+https://archive.org/download/WAR-199six/1996-12-16.ia.mp4
+#EXTINF:-1 tvg-id="nitro-97" tvg-name="1997 Nitro" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="43" group-title="Eras",1997 Nitro
+https://archive.org/download/ORTIN-1997/1997-12-15.ia.mp4
+#EXTINF:-1 tvg-id="raw-97" tvg-name="1997 RAW" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="44" group-title="Eras",1997 RAW
+https://archive.org/download/WAR-1997/1997-03-10.ia.mp4
+#EXTINF:-1 tvg-id="nitro-98" tvg-name="1998 Nitro" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="45" group-title="Eras",1998 Nitro
+https://archive.org/download/ORTIN-1998/1998-08-10.ia.mp4
+#EXTINF:-1 tvg-id="raw-98" tvg-name="1998 RAW" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="46" group-title="Eras",1998 RAW
+https://archive.org/download/WAR-1998/1998-11-23.ia.mp4
+#EXTINF:-1 tvg-id="thunder-1998" tvg-name="1998 Thunder" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="47" group-title="Shows",1998 Thunder
+https://archive.org/download/REDNUHT-1998/1998-10-22.ia.mp4
+#EXTINF:-1 tvg-id="nitro-99" tvg-name="1999 Nitro" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="48" group-title="Eras",1999 Nitro
+https://archive.org/download/ORTIN-1999/1999-01-18.ia.mp4
+#EXTINF:-1 tvg-id="raw-99" tvg-name="1999 RAW" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="49" group-title="Eras",1999 RAW
+https://archive.org/download/wwf-1999-complete-collection/1999-04-26%20WWF%20RAW%20is%20WAR.ia.mp4
+#EXTINF:-1 tvg-id="superstars-1999" tvg-name="1999 Superstars" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="50" group-title="Shows",1999 Superstars
+https://archive.org/download/wwf-1999-complete-collection/1999-06-27%20WWF%20Superstars.mp4
+#EXTINF:-1 tvg-id="thunder-1999" tvg-name="1999 Thunder" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="51" group-title="Shows",1999 Thunder
+https://archive.org/download/REDNUHT-1999/1999-08-04.ia.mp4
+#EXTINF:-1 tvg-id="nitro-2000" tvg-name="2000 Nitro" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="52" group-title="Eras",2000 Nitro
+https://archive.org/download/ORTIN-2000/2000-12-25.ia.mp4
+#EXTINF:-1 tvg-id="raw-2000" tvg-name="2000 RAW" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="53" group-title="Eras",2000 RAW
+https://archive.org/download/WAR-2000/2000-09-04.ia.mp4
+#EXTINF:-1 tvg-id="thunder-2000" tvg-name="2000 Thunder" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="54" group-title="Shows",2000 Thunder
+https://archive.org/download/2000.11.15/2000.09.27.mp4
+#EXTINF:-1 tvg-id="nitro-2001" tvg-name="2001 Nitro" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="55" group-title="Eras",2001 Nitro
+https://archive.org/download/ORTIN-2001/2001-03-19.ia.mp4
+#EXTINF:-1 tvg-id="raw-2001" tvg-name="2001 RAW" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="56" group-title="Eras",2001 RAW
+https://archive.org/download/WAR-2001/2001-06-25.ia.mp4
+#EXTINF:-1 tvg-id="thunder-2001" tvg-name="2001 Thunder" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="57" group-title="Shows",2001 Thunder
+https://archive.org/download/01.03.01_202301/02.28.01.ia.mp4
+#EXTINF:-1 tvg-id="raw-2002" tvg-name="2002 RAW" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="58" group-title="Shows",2002 RAW
+https://archive.org/download/wwe-monday-night-raw-2002-12-23-hd/WWE_Monday_Night_Raw_2002_12_23_HD.ia.mp4
+#EXTINF:-1 tvg-id="raw-2003" tvg-name="2003 RAW" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="59" group-title="Shows",2003 RAW
+https://archive.org/download/2003.12.29/2003.09.01.ia.mp4
+#EXTINF:-1 tvg-id="raw-2004" tvg-name="2004 RAW" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="60" group-title="Shows",2004 RAW
+https://archive.org/download/2004.06.14/2004.12.06.ia.mp4
+#EXTINF:-1 tvg-id="aew-elevation" tvg-name="AEW Dark Elevation" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/aew-elevation.png" tvg-chno="61" group-title="Shows",AEW Dark Elevation
+https://archive.org/download/aew-dark-episode-105-31-08-21/AEW%20Dark%20Episode%20105%2031-08-21.mp4
+#EXTINF:-1 tvg-id="aew-rampage" tvg-name="AEW Rampage" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/aew-rampage.png" tvg-chno="62" group-title="Shows",AEW Rampage
+https://archive.org/download/aew-rampage-episode-5-10-09-21/AEW%20Rampage%20Episode%205%2010-09-21.ia.mp4
+#EXTINF:-1 tvg-id="aew-ai" tvg-name="Best of All In" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="63" group-title="Shows",Best of All In
+https://archive.org/download/okada-vs-omega-series/2025.07.12%20-%20AEW%20All%20in%20Texas%20-%20Kazuchika%20Okada%20vs%20Kenny%20Omega%20V.ia.mp4
+#EXTINF:-1 tvg-id="ajpw-events" tvg-name="AJPW PPVs & Events" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="64" group-title="Shows",AJPW PPVs & Events
+https://archive.org/download/ajpw-super-power-series-2025-day-2-14-06-25/AJPW%20Super%20Power%20Series%202025%20Day%202%2014-06-25.ia.mp4
+#EXTINF:-1 tvg-id="ajpw" tvg-name="All Japan Pro-Wrestling" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/ajpw.png" tvg-chno="65" group-title="Promotions",All Japan Pro-Wrestling
+https://archive.org/download/ajpw-baka-no-jidai-vs-hokuto-army-shin-kiba-ragnarok-24-06-25/AJPW%20BAKA%20NO%20JIDAI%20VS%20HOKUTO%20ARMY%20~%20SHIN-KIBA%20RAGNAROK%2024-06-25.ia.mp4
+#EXTINF:-1 tvg-id="ajpw-carnival" tvg-name="AJPW Champion Carnival" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/ajpw-carnival.png" tvg-chno="66" group-title="Shows",AJPW Champion Carnival
+https://archive.org/download/ajpw-champion-carnival-2022-day-3-11-04-22/AJPW%20Champion%20Carnival%202022%20Day%203%2011-04-22.ia.mp4
+#EXTINF:-1 tvg-id="ajpw-dynamite" tvg-name="AJPW Dynamite Series" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/ajpw-dynamite.png" tvg-chno="67" group-title="Shows",AJPW Dynamite Series
+https://archive.org/download/ajpw-hokkaido-dynamite-series-2026-day-1-26-10-26/AJPW%20Hokkaido%20Dynamite%20Series%202026%20Day%201%2026-10-26.ia.mp4
+#EXTINF:-1 tvg-id="ajpw-excite" tvg-name="AJPW Excite Series" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/ajpw-excite.png" tvg-chno="68" group-title="Shows",AJPW Excite Series
+https://archive.org/download/ajpw-excite-series-2023-day-3-26-02-23/AJPW%20Excite%20Series%202023%20Day%203%2026-02-23.ia.mp4
+#EXTINF:-1 tvg-id="ajpw-series" tvg-name="AJPW New Year Giant Series" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/ajpw-series.png" tvg-chno="69" group-title="Shows",AJPW New Year Giant Series
+https://archive.org/download/ajpw-giant-series-2024-day-1-27-10-24/AJPW%20Giant%20Series%202024%20Day%201%2027-10-24.ia.mp4
+#EXTINF:-1 tvg-id="ajpw-tagleague" tvg-name="AJPW Real World Tag League" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/ajpw-tagleague.png" tvg-chno="70" group-title="Shows",AJPW Real World Tag League
+https://archive.org/download/ajpw-real-world-tag-league-2026-day-2-21-11-26/AJPW%20Real%20World%20Tag%20League%202026%20Day%202%2021-11-26.mp4
+#EXTINF:-1 tvg-id="ajpw-summer" tvg-name="AJPW Summer Action Series" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/ajpw-summer.png" tvg-chno="71" group-title="Shows",AJPW Summer Action Series
+https://archive.org/download/ajpw-summer-action-series-2022-day-5-29-07-22/AJPW%20Summer%20Action%20Series%202022%20Day%205%2029-07-22.ia.mp4
+#EXTINF:-1 tvg-id="ain" tvg-name="Antonio Inoki Network" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/ain.png" tvg-chno="72" group-title="Wrestlers",Antonio Inoki Network
+https://archive.org/download/njpw-wwwf-1978-12-14-bob-backlund-vs.-antonio-inoki/NJPW%20WWF%201980%2005%2027%20BOB%20BACKLUND%20vs.%20DUSTY%20RHODES.mp4
+#EXTINF:-1 tvg-id="awa" tvg-name="American Wrestling Association" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/awa.png" tvg-chno="73" group-title="Promotions",American Wrestling Association
+https://archive.org/download/sgt.-slaughter-vs.-stan-hansen/Sgt.%20Slaughter%20vs.%20Stan%20Hansen.ia.mp4
+#EXTINF:-1 tvg-id="battlarts" tvg-name="BattlArts" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/battlarts.png" tvg-chno="74" group-title="Promotions",BattlArts
+https://archive.org/download/battl-arts-2000.07.19/BattlArts%20-%202000.07.19.ia.mp4
+#EXTINF:-1 tvg-id="bjw-events" tvg-name="Big Japan PPVs & Events" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="75" group-title="Shows",Big Japan PPVs & Events
+https://archive.org/download/bjw-5.5.2011-pt-1/BJW%205.5.2011%20pt2.ia.mp4
+#EXTINF:-1 tvg-id="big-japan" tvg-name="Big Japan Pro Wrestling" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/big-japan.png" tvg-chno="76" group-title="Promotions",Big Japan Pro Wrestling
+https://archive.org/download/bjw-ikkitousen-death-match-survivor-2021-24-03-21/BJW%20Ikkitousen%20Death%20Match%20Survivor%202021%2024-03-21.ia.mp4
+#EXTINF:-1 tvg-id="bsn" tvg-name="Bloodsport Network" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/bsn.png" tvg-chno="77" group-title="Promotions",Bloodsport Network
+https://archive.org/download/gcw-josh-barnetts-bloodsport-6-08-04-21/GCW%20Josh%20Barnett%27s%20Bloodsport%206%2008-04-21.mp4
+#EXTINF:-1 tvg-id="fcw-tv" tvg-name="championship wrestling from florida" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="78" group-title="Promotions",championship wrestling from florida
+https://archive.org/download/classic-wrestling-from-florida-featuring-dusty-rhodes-championship-wrestling-from-florida/Classic%20Wrestling%20From%20Florida%20%28Featuring%20Dusty%20Rhodes%29%20%28Championship%20Wrestling%20From%20Florida%29.mp4
+#EXTINF:-1 tvg-id="chi" tvg-name="Chikara" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/chi.png" tvg-chno="79" group-title="Promotions",Chikara
+https://archive.org/download/2005-04-17-chikara-grape-american-bash/2005_04_17_CHIKARA_-_Grape_American_Bash.mp4
+#EXTINF:-1 tvg-id="chikara-events" tvg-name="CHIKARA PPVs & Events" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="80" group-title="Shows",CHIKARA PPVs & Events
+https://archive.org/download/2005-07-22-chikara-young-lions-cup-iii-tag-1/2005_07_22_CHIKARA_-_Young_Lions_Cup_III_-_Night_1.mp4
+#EXTINF:-1 tvg-id="czw-tv" tvg-name="Combat Zone Wrestling" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/czw-tv.png" tvg-chno="81" group-title="Promotions",Combat Zone Wrestling
+https://archive.org/download/czw-best-of-the-best-5/2005-07-09%20CZW%20High%20Stakes%203.mp4
+#EXTINF:-1 tvg-id="ddt-events" tvg-name="DDT PPVs & Events" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="82" group-title="Shows",DDT PPVs & Events
+https://archive.org/download/ddt-never-mind-2021-in-yoyogi-26-12-21/DDT%20Never%20Mind%202021%20In%20Yoyogi%2026-12-21.ia.mp4
+#EXTINF:-1 tvg-id="ddt-pro" tvg-name="DDT Pro-Wrestling" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/ddt-pro.png" tvg-chno="83" group-title="Promotions",DDT Pro-Wrestling
+https://archive.org/download/ddt-dramatic-fantasia-7/DDT%20Dramatic%20Fantasia%20%237.mp4
+#EXTINF:-1 tvg-id="dragongate-events" tvg-name="Dragon Gate PPVs & Events" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="84" group-title="Shows",Dragon Gate PPVs & Events
+https://archive.org/download/dragongate_infinity_640/DRAGONGATE%20Infinity%20%23640%20KING%20OF%20GATE%202025%20-%20Day%201%20%282025.11.06%29.mp4
+#EXTINF:-1 tvg-id="dgtv" tvg-name="Dragongate" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/dgtv.png" tvg-chno="85" group-title="Promotions",Dragongate
+https://archive.org/download/2024.12.17-dragon-gate-fantastic-gate-2024-tag-4/%2806.10.2022%29%20DRAGONGATE%20The%20Gate%20of%20Victory%202022-%20Tag%205%20%28360p%29%20%28via%20Skyload%29.mp4
+#EXTINF:-1 tvg-id="93ecdub" tvg-name="ECW 1993" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="86" group-title="Eras",ECW 1993
+https://archive.org/download/01.02-jun-akiyama-vs.-steve-williams-ajpw-new-year-giant-series-1993-tag-1/01.23%20Eddie%20Gilbert%20vs.%20Terry%20Funk%20ECW%20Battle%20Of%20The%20Belts.mp4
+#EXTINF:-1 tvg-id="94ecdub" tvg-name="ECW 1994" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="87" group-title="Eras",ECW 1994
+https://archive.org/download/re-c-dub-1994-complete/1994/Hardcore%20TV/15%20-%20April%2019th%201994.mp4
+#EXTINF:-1 tvg-id="96ecdub" tvg-name="ECW 1996" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="88" group-title="Eras",ECW 1996
+https://archive.org/download/re-c-dub-1996-complete/1996/Hardcore%20TV/48%20-%20November%2026th%201996.mp4
+#EXTINF:-1 tvg-id="97ecdub" tvg-name="ECW 1997" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="89" group-title="Eras",ECW 1997
+https://archive.org/download/re-c-dub-1997-complete/1997/Hardcore%20TV/34%20-%20August%2026th%201997%20.ia.mp4
+#EXTINF:-1 tvg-id="98ecdub" tvg-name="ECW 1998" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="90" group-title="Eras",ECW 1998
+https://archive.org/download/re-c-dub-1998-complete/1998/Hardcore%20TV/50%20-%20December%2019th%201998.ia.mp4
+#EXTINF:-1 tvg-id="99ecdub" tvg-name="ECW 1999" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="91" group-title="Eras",ECW 1999
+https://archive.org/download/re-c-dub-1999-complete/1999/Hardcore%20TV/15%20-%20April%2010th%201999.mp4
+#EXTINF:-1 tvg-id="200ecdub" tvg-name="ECW 2000" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="92" group-title="Eras",ECW 2000
+https://archive.org/download/re-c-dub-2000-complete/2000/Hardcore%20TV/15%20-%20April%208th%202000.mp4
+#EXTINF:-1 tvg-id="ecw-events" tvg-name="ECW PPVs & Events" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="93" group-title="Shows",ECW PPVs & Events
+https://archive.org/download/re-c-dub-2000-complete/2000/PPVs/01%20-%20ECW%20Guilty%20As%20Charged%20%282000%29.mp4
+#EXTINF:-1 tvg-id="ecw-tv" tvg-name="ECW Supershows" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/ecw-tv.png" tvg-chno="94" group-title="Promotions",ECW Supershows
+https://archive.org/download/MoreWCE96SCs/ECWAMOR.mp4
+#EXTINF:-1 tvg-id="ecw-hardcoretv" tvg-name="ECW Hardcore TV" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/ecw-hardcoretv.png" tvg-chno="95" group-title="Shows",ECW Hardcore TV
+https://archive.org/download/49-december-4th/24%20-%20June%2012th.mp4
+#EXTINF:-1 tvg-id="fmw" tvg-name="Frontier Martial-Arts Wrestling" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/fmw.png" tvg-chno="96" group-title="Promotions",Frontier Martial-Arts Wrestling
+https://archive.org/download/8-hayabusa-vs.-tetsuhiro-kuroda-5-22-01/33%29%20Hayabusa%20vs.%20The%20Gladiator%209_26_95.mp4
+#EXTINF:-1 tvg-id="gcw-tv" tvg-name="Game Changer Wrestling" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/gcw-tv.png" tvg-chno="97" group-title="Promotions",Game Changer Wrestling
+https://archive.org/download/gcw-2024.05.26-take-a-picture-2024/%285-25-2024%29%20-%20GCW%20-%20Take%20A%20Picture%202024.mp4
+#EXTINF:-1 tvg-id="gcw-events" tvg-name="GCW PPVs & Events" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="98" group-title="Shows",GCW PPVs & Events
+https://archive.org/download/gcw-homecoming-weekend-2021-tag-2/%287-25-2021%29%20-%20GCW%20-%20Homecoming%202021%20-%20Tag%202.mp4
+#EXTINF:-1 tvg-id="hauwf" tvg-name="Herb Abrams Network" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="99" group-title="Promotions",Herb Abrams Network
+https://archive.org/download/HerbAbramsUWF/31.mp4
+#EXTINF:-1 tvg-id="hustle" tvg-name="HUSTLE" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="100" group-title="Promotions",HUSTLE
+https://archive.org/download/hustle-09.02.2005hustlehousevol.5imcalledyinling/HUSTLE%2002_09_2005%20HUSTLE%20House%20Vol.%205%20-%20I%27m%20Called%20Yinling-487517522_456239246.ia.mp4
+#EXTINF:-1 tvg-id="ij-tv" tvg-name="IWA Japan" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="101" group-title="Promotions",IWA Japan
+https://archive.org/download/iwa-japan_202203/IWA%20JAPAN%20-%2002-02-1997%20-%20IWA%20~RE-START%20-%20New%20Legend~%20%28Samurai%21%20TV%29%20%28taped%2001-24-1997%20from%20Tokyo%20Korakuen%20Hall%29.mp4
+#EXTINF:-1 tvg-id="jcw" tvg-name="Juggalo Championship Wrestling" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="102" group-title="Promotions",Juggalo Championship Wrestling
+https://archive.org/download/jcw-lunacy/JCW%20Lunacy%20Episode%2009%20%282024.10.23%29%20-%20Nashville.mp4
+#EXTINF:-1 tvg-id="cena" tvg-name="John Cena" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/cena.png" tvg-chno="103" group-title="Wrestlers",John Cena
+https://archive.org/download/johncenaheadcanon/John%20Cena%20Headcanon%20Season%202%20Super%20Cena/John%20Cena%20Headcanon%20Season%202%20Ep%203%20The%20Jorts%20Jobber.ia.mp4
+#EXTINF:-1 tvg-id="joshi-indies" tvg-name="Joshi Indies" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/joshi-indies.png" tvg-chno="104" group-title="Promotions",Joshi Indies
+https://archive.org/download/sead-linnng-2020-final-battle-2020.12.23/SEAdLINNNG%20~2020%20Final%20Battle%21~%20%282020.12.23%29%5B720p30%5D.ia.mp4
+#EXTINF:-1 tvg-id="joshi-events" tvg-name="Joshi PPVs & Events" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="105" group-title="Shows",Joshi PPVs & Events
+https://archive.org/download/ajw-japan-grand-prix-1990-17-06-90/AJW%20Japan%20Grand%20Prix%201990%2017-06-90.ia.mp4
+#EXTINF:-1 tvg-id="joshi" tvg-name="Joshi Puroresu" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/joshi.png" tvg-chno="106" group-title="Promotions",Joshi Puroresu
+https://archive.org/download/stardom-nighter-in-korakuen-2026-apr-2026.04.08/STARDOM%20NIGHTER%20in%20KORAKUEN%202026%20Apr%20%282026.04.08%29%5B1080p30%5D.ia.mp4
+#EXTINF:-1 tvg-id="ajwc-tv" tvg-name="AJW Classics" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="107" group-title="Shows",AJW Classics
+https://archive.org/download/ajw-classics-7/AJW%20Classics%20%237.ia.mp4
+#EXTINF:-1 tvg-id="jwp" tvg-name="JWP" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="108" group-title="Promotions",JWP
+https://archive.org/download/jwp-14th-july-1988-handheld-180842215-456241950/JWP_%2014th%20July%201988%20%20%28%20Handheld%29-180842215_456241950.ia.mp4
+#EXTINF:-1 tvg-id="kaientai-dojo" tvg-name="Kaientai Dojo" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/kaientai-dojo.png" tvg-chno="109" group-title="Promotions",Kaientai Dojo
+https://archive.org/download/k-dojo-club-k-super-evolution-2/k-dojo%20CLUB%20K%20super%20necessary%205-24-2003.mp4
+#EXTINF:-1 tvg-id="omega-24-7" tvg-name="Kenny Omega" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/omega-24-7.png" tvg-chno="110" group-title="Wrestlers",Kenny Omega
+https://archive.org/download/okada-vs-omega-series/2018-04%20-%20Dominion%20-%20Okada%20%28c%29%20vs%20Omega.mp4
+#EXTINF:-1 tvg-id="aaa-tv" tvg-name="AAA Lucha" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="111" group-title="Promotions",AAA Lucha
+https://archive.org/download/aaa-triplemania-xxxi-monterrey-16-04-23/AAA%20Triplemania%20XXXI%20Monterrey%2016-04-23.ia.mp4
+#EXTINF:-1 tvg-id="cmll-tv" tvg-name="CMLL" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="112" group-title="Promotions",CMLL
+https://archive.org/download/cmll-sabados-de-coliseo-04.05.2024/CMLL%20Sabados%20De%20Coliseo%20%2804.05.2024%29_-4499945_456253061_1080p.mp4
+#EXTINF:-1 tvg-id="lu-tv" tvg-name="Lucha Underground" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="113" group-title="Promotions",Lucha Underground
+https://archive.org/download/season2-lucha-underground/2x22%20-%20Fame%20and%20Fortune.mp4
+#EXTINF:-1 tvg-id="marigold" tvg-name="Marigold" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/marigold.png" tvg-chno="114" group-title="Promotions",Marigold
+https://archive.org/download/marigold-battle-heart-2026-day-10-15-11-26/Marigold%20Battle%20Heart%202026%20Day%2010%2015-11-26.mp4
+#EXTINF:-1 tvg-id="memphis" tvg-name="Memphis Wrestling" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/memphis.png" tvg-chno="115" group-title="Promotions",Memphis Wrestling
+https://archive.org/download/cwa-87-08-01-wmc/CWA%2087-01-17.mp4
+#EXTINF:-1 tvg-id="michinoku-events" tvg-name="Michinoku Pro PPVs & Events" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="116" group-title="Shows",Michinoku Pro PPVs & Events
+https://archive.org/download/michinoku-pro-1996.11.06-11/Michinoku%20Pro%20-%201996.11.06-11.mp4
+#EXTINF:-1 tvg-id="michinoku-pro" tvg-name="Michinoku Pro Wrestling" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/michinoku-pro.png" tvg-chno="117" group-title="Promotions",Michinoku Pro Wrestling
+https://archive.org/download/michinoku-pro-1996.01.10/Michinoku%20Pro%20-%201996.01.10.mp4
+#EXTINF:-1 tvg-id="mid-south-wrestling-1984" tvg-name="1984 Mid-South Wrestling" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="118" group-title="Shows",1984 Mid-South Wrestling
+https://archive.org/download/msw.-1984.05.03-mid-south-wrestling-ep-243-restored-k-81.x-265/MSW.1984.07.19%20Mid%20South%20Wrestling%20Ep%20254%20Restored-k81.x265.ia.mp4
+#EXTINF:-1 tvg-id="mid-south-wrestling" tvg-name="Mid-South Wrestling" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="119" group-title="Shows",Mid-South Wrestling
+https://archive.org/download/msw.-1981.12.23-mid-south-wrestling-ep-120-restored/MSW.1982.11.04%20Mid%20South%20Wrestling%20Ep%20165%20Restored-k81.x265.ia.mp4
+#EXTINF:-1 tvg-id="midsouth" tvg-name="Mid-South Wrestling Matches" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/midsouth.png" tvg-chno="120" group-title="Promotions",Mid-South Wrestling Matches
+https://archive.org/download/msw.-1985.11.11-mid-south-wrestling-tear-down-new-orleans.x-265/MSW.1985.09.22%20Butch%20Reed%20vs%20Dick%20Murdoch%20-%20The%20Myriad%2C%20Oklahoma%20City.x265.ia.mp4
+#EXTINF:-1 tvg-id="mid-south-power-pro-wrestling" tvg-name="Mid-South Power Pro Wrestling" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="121" group-title="Shows",Mid-South Power Pro Wrestling
+https://archive.org/download/uwf.-1986.06.21-power-pro-wrestling-restored-k-81.x-265/MSW.1985.01.19%20Power%20Pro%20Wrestling.x265.ia.mp4
+#EXTINF:-1 tvg-id="mlw" tvg-name="Major League Wrestling" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/mlw.png" tvg-chno="122" group-title="Promotions",Major League Wrestling
+https://archive.org/download/mlw-events-from-2002-2004/MLW.2003.06.20.Hybrid.Hell.DVDRip.x264-RUDOS.mp4
+#EXTINF:-1 tvg-id="mlw-events" tvg-name="MLW PPVs & Events" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="123" group-title="Shows",MLW PPVs & Events
+https://archive.org/download/mlw-kings-of-colosseum-2024-06-01-24/MLW%20Kings%20Of%20Colosseum%202024%2006-01-24.ia.mp4
+#EXTINF:-1 tvg-id="mlw-fusion" tvg-name="MLW Fusion" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="124" group-title="Shows",MLW Fusion
+https://archive.org/download/mlw-fusion-alpha-11-01-12-21/MLW%20Fusion%20ALPHA%2011%2001-12-21.mp4
+#EXTINF:-1 tvg-id="mlw-underground" tvg-name="MLW Underground" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="125" group-title="Shows",MLW Underground
+https://archive.org/download/mlw-underground-tv-episodes-01-30/2003.10.27%20-%20MLW%20Underground%20TV%20%2330.ia.mp4
+#EXTINF:-1 tvg-id="njpw" tvg-name="New Japan Pro-Wrestling" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/njpw.png" tvg-chno="126" group-title="Promotions",New Japan Pro-Wrestling
+https://archive.org/download/njpw-best-of-the-super-junior-33-day-13-05-06-26/NJPW%20Best%20Of%20The%20Super%20Junior%2033%20Day%2013%2005-06-26.ia.mp4
+#EXTINF:-1 tvg-id="njpw-events" tvg-name="NJPW PPVs & Events" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="127" group-title="Shows",NJPW PPVs & Events
+https://archive.org/download/njpw-road-to-tokyo-dome-2025-day-1-19-12-25/NJPW%20Road%20To%20Tokyo%20Dome%202025%20Day%201%2019-12-25.ia.mp4
+#EXTINF:-1 tvg-id="njpw-destructi" tvg-name="NJPW Destruction" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/njpw-destructi.png" tvg-chno="128" group-title="Shows",NJPW Destruction
+https://archive.org/download/njpw-destruction-in-kobe-2026-27-09-26/NJPW%20Destruction%20In%20Kobe%202026%2027-09-26.ia.mp4
+#EXTINF:-1 tvg-id="njpw-fighting" tvg-name="NJPW Fighting Spirit" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="129" group-title="Shows",NJPW Fighting Spirit
+https://archive.org/download/njpw-fighting-spirit-unleashed-11-09-20/NJPW%20Fighting%20Spirit%20Unleashed%2011-09-20.ia.mp4
+#EXTINF:-1 tvg-id="njpw-g1climax" tvg-name="NJPW G1 Climax" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/njpw-g1climax.png" tvg-chno="130" group-title="Shows",NJPW G1 Climax
+https://archive.org/download/njpw-g-1-climax-32-day-2-17-07-22/NJPW%20G1%20Climax%2032%20Day%202%2017-07-22.ia.mp4
+#EXTINF:-1 tvg-id="njpw-japan" tvg-name="NJPW New Japan Cup" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="131" group-title="Shows",NJPW New Japan Cup
+https://archive.org/download/njpw-new-japan-cup-2022-day-8-14-03-22/NJPW%20New%20Japan%20Cup%202022%20Day%208%2014-03-22.ia.mp4
+#EXTINF:-1 tvg-id="njpw-beginning" tvg-name="NJPW The New Beginning" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="132" group-title="Shows",NJPW The New Beginning
+https://archive.org/download/njpw-road-to-the-new-beginning-2021-day-12-08-02-21/NJPW%20Road%20To%20The%20New%20Beginning%202021%20Day%2012%2008-02-21.ia.mp4
+#EXTINF:-1 tvg-id="njpw-wp" tvg-name="NJPW World Pro-Wrestling" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/njpw-wp.png" tvg-chno="133" group-title="Shows",NJPW World Pro-Wrestling
+https://archive.org/download/fantastic-story-in-tokyo-dome-and-fighting-spirit-93-world-pro-wrestling/1993.01.04c-NJPW-THE%20CLIMAX%20OF%20WRESTLING-Riki%20Choshu%20VS%20Genichiro%20Tenryu%20%28WAR%29.mp4
+#EXTINF:-1 tvg-id="njpw-league" tvg-name="NJPW World Tag League" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="134" group-title="Shows",NJPW World Tag League
+https://archive.org/download/njpw-world-tag-league-2021-day-9-07-12-21_202112/NJPW%20World%20Tag%20League%202021%20Day%209%2007-12-21.mp4
+#EXTINF:-1 tvg-id="njpw-wk" tvg-name="NJPW Wrestle Kingdom" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/njpw-wk.png" tvg-chno="135" group-title="Shows",NJPW Wrestle Kingdom
+https://archive.org/download/njpw-wrestle-kingdom-20-in-tokyo-dome-04-01-26/NJPW%20Wrestle%20Kingdom%2020%20In%20Tokyo%20Dome%2004-01-26.ia.mp4
+#EXTINF:-1 tvg-id="njpw-wrestling" tvg-name="NJPW Wrestling Dontaku" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/njpw-wrestling.png" tvg-chno="136" group-title="Shows",NJPW Wrestling Dontaku
+https://archive.org/download/njpw.-road.-to.-wrestling.-dontaku.-2026.04.26.-ja.-720p.-web.h-264-hc/NJPW.Road.To.Wrestling.Dontaku.2026.04.20.EN.720p.WEB.h264-HC.ia.mp4
+#EXTINF:-1 tvg-id="noah-events" tvg-name="NOAH PPVs & Events" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="137" group-title="Shows",NOAH PPVs & Events
+https://archive.org/download/noah-29.3.2008-pt-1/NOAH%2029.3.2008%20pt1.ia.mp4
+#EXTINF:-1 tvg-id="noah-tv" tvg-name="NOAH-TV" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/noah-tv.png" tvg-chno="138" group-title="Promotions",NOAH-TV
+https://archive.org/download/noah-lethal-odyssey-tour-2026-20-11-26/NOAH%20Lethal%20Odyssey%20Tour%202026%2020-11-26.mp4
+#EXTINF:-1 tvg-id="noah-voyage" tvg-name="NOAH Great Voyage" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/noah-voyage.png" tvg-chno="139" group-title="Shows",NOAH Great Voyage
+https://archive.org/download/NOAH.23.09.2002/%2823.09.2002%29%20NOAH%20Great%20Voyage%202002.mp4
+#EXTINF:-1 tvg-id="noah-n1victory" tvg-name="NOAH N-1 Victory" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/noah-n1victory.png" tvg-chno="140" group-title="Shows",NOAH N-1 Victory
+https://archive.org/download/noah-n-1-victory-2022-day-5-19-08-22/NOAH%20N-1%20VICTORY%202022%20Day%205%2019-08-22.ia.mp4
+#EXTINF:-1 tvg-id="noah-navigatio" tvg-name="NOAH Navigation" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/noah-navigatio.png" tvg-chno="141" group-title="Shows",NOAH Navigation
+https://archive.org/download/noah-star-navigation-2023-24-11-23/NOAH%20Star%20Navigation%202023%2024-11-23.ia.mp4
+#EXTINF:-1 tvg-id="nwa-crockett" tvg-name="NWA Crockett" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/nwa-crockett.png" tvg-chno="142" group-title="Promotions",NWA Crockett
+https://archive.org/download/wcw.-1988.04.-clash-of-the-champions-02-restored-2021-ch/WCW.1988.04.Clash-of-the-Champions-02%20restored%202021-ch.ia.mp4
+#EXTINF:-1 tvg-id="osaka-pro" tvg-name="Osaka Pro Wrestling" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/osaka-pro.png" tvg-chno="143" group-title="Promotions",Osaka Pro Wrestling
+https://archive.org/download/Sasakiinossakapro/%2802%252F13_%20Part%202%20Osaka%20Hurricane.mp4
+#EXTINF:-1 tvg-id="ott-wrestling" tvg-name="OTT Wrestling" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="144" group-title="Promotions",OTT Wrestling
+https://archive.org/download/ottcontenders7/Over.The.Top.Wrestling.2018.03.18.Contenders.7.Outer.Space.Odyssey.SuperShow.1080p.WEB.h264-iNDYHEEL.mp4
+#EXTINF:-1 tvg-id="progress-events" tvg-name="PROGRESS PPVs & Events" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="145" group-title="Shows",PROGRESS PPVs & Events
+https://archive.org/download/progress-chapter-194-super-strong-style-16-tournament-edition-2026-day-2-04-05-26/PROGRESS%20Chapter%20194%20Super%20Strong%20Style%2016%20Tournament%20Edition%202026%20Day%202%2004-05-26.ia.mp4
+#EXTINF:-1 tvg-id="progress" tvg-name="PROGRESS Wrestling" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="146" group-title="Promotions",PROGRESS Wrestling
+https://archive.org/download/progress-chapter-183-hundred-volts-25-08-25/PROGRESS%20Chapter%20183%20Hundred%20Volts%2025-08-25.ia.mp4
+#EXTINF:-1 tvg-id="pwg" tvg-name="Pro Wrestling Guerrilla" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/pwg.png" tvg-chno="147" group-title="Promotions",Pro Wrestling Guerrilla
+https://archive.org/download/pwg.-2006.01.07.-cruisin.-for.-a.-bruisin.-dvdrip.x-264-rudos/PWG.2006.02.18.European.Vacation.Germany.DVDRip.x264-RUDOS.mp4
+#EXTINF:-1 tvg-id="revpro" tvg-name="Revolution Pro Wrestling" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/revpro.png" tvg-chno="148" group-title="Promotions",Revolution Pro Wrestling
+https://archive.org/download/rev-pro-live-in-london-86-02-06-24/RevPro%20Live%20in%20London%2086%2002-06-24.mp4
+#EXTINF:-1 tvg-id="revpro-events" tvg-name="RevPro PPVs & Events" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="149" group-title="Shows",RevPro PPVs & Events
+https://archive.org/download/rev-pro-uprising-2021-21-11-21/RevPro%20Uprising%202021%2021-11-21.ia.mp4
+#EXTINF:-1 tvg-id="piper" tvg-name="Roddy Piper" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/piper.png" tvg-chno="150" group-title="Wrestlers",Roddy Piper
+https://archive.org/download/rowdy-roddy-piper-the-ultimate-collection-volume-14/Rowdy%20Roddy%20Piper%20-%20The%20Ultimate%20Collection%20-%20Volume%20%2314.mp4
+#EXTINF:-1 tvg-id="croh" tvg-name="Ring of Honor" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/croh.png" tvg-chno="151" group-title="Promotions",Ring of Honor
+https://archive.org/download/roh-on-honor-club-episode-127-31-07-25/ROH%20on%20HonorClub%20Episode%20127%2031-07-25.ia.mp4
+#EXTINF:-1 tvg-id="roh-wrestling" tvg-name="ROH Wrestling" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/roh-wrestling.png" tvg-chno="152" group-title="Shows",ROH Wrestling
+https://archive.org/download/roh-wrestling-22-10-21/ROH%20Wrestling%2022-10-21.ia.mp4
+#EXTINF:-1 tvg-id="si-tv" tvg-name="Shoot Interviews" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/si-tv.png" tvg-chno="153" group-title="Wrestlers",Shoot Interviews
+https://archive.org/download/rf-video-presents-shoot-interview-with-taz-part-2/RF%20Video%20Presents%20Shoot%20Interview%20with%20Taz%20Part%202.ia.mp4
+#EXTINF:-1 tvg-id="st-tv" tvg-name="Smoky Mountain Wrestling TV" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/st-tv.png" tvg-chno="154" group-title="Promotions",Smoky Mountain Wrestling TV
+https://archive.org/download/smw-tv-1992-06-20/SMW%20TV%201992-08-22.mp4
+#EXTINF:-1 tvg-id="sh-tv" tvg-name="Stan Hansen" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/sh-tv.png" tvg-chno="155" group-title="Wrestlers",Stan Hansen
+https://archive.org/download/ajpw-the-destroyer-retirement-match-pro-wres-memory-of-fierce-fight/1993.07.29d-AJPW-Special%20Match-Kenta%20Kobashi%20VS%20Stan%20Hansen.mp4
+#EXTINF:-1 tvg-id="star" tvg-name="Stardom" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/star.png" tvg-chno="156" group-title="Promotions",Stardom
+https://archive.org/download/stardom-ittenyeon-stardom-gate-2024-04-01-24/Stardom%20Ittenyeon%20Stardom%20Gate%202024%2004-01-24.ia.mp4
+#EXTINF:-1 tvg-id="stardom-events" tvg-name="Stardom PPVs & Events" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="157" group-title="Shows",Stardom PPVs & Events
+https://archive.org/download/stardom-dream-queendom-2025-jp-2025.12.29/STARDOM%20DREAM%20QUEENDOM%202025%20%5BJP%5D%20%282025.12.29%29.ia.mp4
+#EXTINF:-1 tvg-id="stardom-5star" tvg-name="Stardom 5Star Grand Prix" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/stardom-5star.png" tvg-chno="158" group-title="Shows",Stardom 5Star Grand Prix
+https://archive.org/download/stardom-5-star-grand-prix-2021-day-5-09-08-21/Stardom%205STAR%20Grand%20Prix%202021%20Day%205%2009-08-21.ia.mp4
+#EXTINF:-1 tvg-id="stardom-cinder" tvg-name="Stardom Cinderella Tournament" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/stardom-cinder.png" tvg-chno="159" group-title="Shows",Stardom Cinderella Tournament
+https://archive.org/download/stardom-cinderella-tournament-2022-final-29-04-22/Stardom%20Cinderella%20Tournament%202022%20Final%2029-04-22.ia.mp4
+#EXTINF:-1 tvg-id="stardom-goddes" tvg-name="Stardom Goddesses of Stardom" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/stardom-goddes.png" tvg-chno="160" group-title="Shows",Stardom Goddesses of Stardom
+https://archive.org/download/stardom-goddesses-of-stardom-tag-league-2026-day-6-15-11-26/Stardom%20Goddesses%20Of%20Stardom%20Tag%20League%202026%20Day%206%2015-11-26.mp4
+#EXTINF:-1 tvg-id="tbn" tvg-name="The Baba Network" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/tbn.png" tvg-chno="161" group-title="Wrestlers",The Baba Network
+https://archive.org/download/kyohei-wada-fumihito-kihara-produce-giant-baba-death-23rd-anniversary-memorial-04-02-21/Kyohei%20Wada%20%26%20Fumihito%20Kihara%20Produce%20Giant%20Baba%20Death%2023rd%20Anniversary%20Memorial%2004-02-21.ia.mp4
+#EXTINF:-1 tvg-id="muta" tvg-name="The Great Muta" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/muta.png" tvg-chno="162" group-title="Wrestlers",The Great Muta
+https://archive.org/download/njpw-the-great-muta-special-edition/2-3%20Great%20Muta%20vs%20Shinya%20Hashimoto-92.9.23.ia.mp4
+#EXTINF:-1 tvg-id="hhn" tvg-name="The Hulk Hogan Network" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/hhn.png" tvg-chno="163" group-title="Wrestlers",The Hulk Hogan Network
+https://archive.org/download/Thunduh-in-parroteyes/Thunder%20in%20Paradise%20%281994%29%20complete%20season%201%20480p%20LQ/05.mp4
+#EXTINF:-1 tvg-id="tsn" tvg-name="The Shooters Channel" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/tsn.png" tvg-chno="164" group-title="Wrestlers",The Shooters Channel
+https://archive.org/download/BigFight_FIELDS_Fight_For_Japan_New_Year_2011_REUPLOAD/DREAM%20NYE%202011.4.mp4
+#EXTINF:-1 tvg-id="tjpw-tv" tvg-name="TJPW" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/tjpw-tv.png" tvg-chno="165" group-title="Promotions",TJPW
+https://archive.org/download/2023.03.18.tjpw/2023.03.18.tjpwedit.mp4
+#EXTINF:-1 tvg-id="tjpw-events" tvg-name="TJPW PPVs & Events" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="166" group-title="Shows",TJPW PPVs & Events
+https://archive.org/download/tjpw-tokyo-princess-cup-2020-day-2-09-08-20/TJPW%20Tokyo%20Princess%20Cup%202020%20Day%202%2009-08-20.ia.mp4
+#EXTINF:-1 tvg-id="tna-events" tvg-name="TNA PPVs & Events" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="167" group-title="Shows",TNA PPVs & Events
+https://archive.org/download/tna-victory-road-2025-26-09-25/TNA%20Victory%20Road%202025%2026-09-25.ia.mp4
+#EXTINF:-1 tvg-id="tna" tvg-name="TNA Wrestling" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/tna.png" tvg-chno="168" group-title="Promotions",TNA Wrestling
+https://archive.org/download/impact-wrestling-10-11-20/Impact%20Wrestling%2010-11-20.mp4
+#EXTINF:-1 tvg-id="twa-tv" tvg-name="Tri-State Wrestling Alliance" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="169" group-title="Promotions",Tri-State Wrestling Alliance
+https://archive.org/download/1990-06-09-twa-summer-sizzler-1/1990%2006%2009%20Twa%20Summer%20Sizzler-1.ia.mp4
+#EXTINF:-1 tvg-id="ut-tv" tvg-name="USWA TV" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/ut-tv.png" tvg-chno="170" group-title="Promotions",USWA TV
+https://archive.org/download/uswa-championship-sports-90-08-25/USWA%2090-05-12%20Part%201.mp4
+#EXTINF:-1 tvg-id="uwfi-i-tv" tvg-name="UWFi" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="171" group-title="Wrestlers",UWFi
+https://archive.org/download/1.-uwf-i-vs-njpw-all-out-contend-battle-1-oct-11-1995/1.%20UWF-I%20vs%20NJPW%20ALL%20OUT%20CONTEND%20BATTLE%201%20-%20Oct%2011%201995.ia.mp4
+#EXTINF:-1 tvg-id="war-tenryu" tvg-name="WAR (Tenryu)" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="172" group-title="Promotions",WAR (Tenryu)
+https://archive.org/download/war-1995-12-08-vhs/WAR%20-%201995_12_08%20VHS.mp4
+#EXTINF:-1 tvg-id="wcpw-events" tvg-name="WCPW PPVs & Events" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="173" group-title="Shows",WCPW PPVs & Events
+https://archive.org/download/built-to-destroy-17-from-peter-willis/Built%20To%20Destroy%20%2717%20from%20Peter%20Willis.mp4
+#EXTINF:-1 tvg-id="wcpw" tvg-name="What Culture Pro Wrestling" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/wcpw.png" tvg-chno="174" group-title="Promotions",What Culture Pro Wrestling
+https://archive.org/download/wcpwloaded10frompeterwillis/WCPW%20Loaded%20%2310%20from%20Peter%20Willis.mp4
+#EXTINF:-1 tvg-id="wcw-events" tvg-name="WCW PPVs & Events" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="175" group-title="Shows",WCW PPVs & Events
+https://archive.org/download/jan-01-1996-dec-30-1996/03%2016%201996%20SN.mp4
+#EXTINF:-1 tvg-id="wcw" tvg-name="World Championship Wrestling" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/wcw.png" tvg-chno="176" group-title="Promotions",World Championship Wrestling
+https://archive.org/download/jan-3-2000-dec-27-2000/02%2021%202000%20N.ia.mp4
+#EXTINF:-1 tvg-id="wcw-cotc" tvg-name="WCW Clash of the Champions" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/wcw-cotc.png" tvg-chno="177" group-title="Shows",WCW Clash of the Champions
+https://archive.org/download/nwa-clash-of-the-champions-4-seasons-beatings-07-12-1988/NWA%20Clash%20Of%20The%20Champions%204%20Season%27s%20Beatings%2007-12-1988.ia.mp4
+#EXTINF:-1 tvg-id="wcw-fallbrawl" tvg-name="WCW Fall Brawl" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/wcw-fallbrawl.png" tvg-chno="178" group-title="Shows",WCW Fall Brawl
+https://archive.org/download/wcw-1996/044.%20WCW%20Fall%20Brawl_S04E01_WCW%20Fall%20Brawl%201996.mp4
+#EXTINF:-1 tvg-id="wcw-bash" tvg-name="WCW Great American Bash" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/wcw-bash.png" tvg-chno="179" group-title="Shows",WCW Great American Bash
+https://archive.org/download/wcw.-1987.03.-nwa.-the.-great.-american.-bash.-tour-1987-set-c-ch/WCW.1987.03.NWA.The.Great.American.Bash.Tour%201987%20Set%20C%20-ch-.ia.mp4
+#EXTINF:-1 tvg-id="wcw-halloween" tvg-name="WCW Halloween Havoc" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/wcw-halloween.png" tvg-chno="180" group-title="Shows",WCW Halloween Havoc
+https://archive.org/download/wcw-1996/051.%20Halloween%20Havoc_S08E01_Halloween%20Havoc%201996.mp4
+#EXTINF:-1 tvg-id="wcw-mainevent" tvg-name="WCW Main Event" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/wcw-mainevent.png" tvg-chno="181" group-title="Shows",WCW Main Event
+https://archive.org/download/1990-12-23/1990-02-18.ia.mp4
+#EXTINF:-1 tvg-id="wcw-mn" tvg-name="WCW Monday Nitro" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/wcw-mn.png" tvg-chno="182" group-title="Shows",WCW Monday Nitro
+https://archive.org/download/wcw-1996/012.%20WCW%20Monday%20Nitro_S02E11_March%2018%2C%201996.mp4
+#EXTINF:-1 tvg-id="wcw-powerhour" tvg-name="WCW Power Hour" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/wcw-powerhour.png" tvg-chno="183" group-title="Shows",WCW Power Hour
+https://archive.org/download/1992-10-03/1992-03-21.ia.mp4
+#EXTINF:-1 tvg-id="wcw-pw" tvg-name="WCW Pro Wrestling" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/wcw-pw.png" tvg-chno="184" group-title="Shows",WCW Pro Wrestling
+https://archive.org/download/wcw.-pro.-1991.complete/WCW.Pro.1991.08.03.VHSRip.x264-RR.mp4
+#EXTINF:-1 tvg-id="wcw-sn" tvg-name="WCW Saturday Night" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/wcw-sn.png" tvg-chno="185" group-title="Shows",WCW Saturday Night
+https://archive.org/download/nwa-8-13-88-and-8-20-88/NWA%204-9-88.ia.mp4
+#EXTINF:-1 tvg-id="wcw-starrcade" tvg-name="WCW Starrcade in Tokyo Dome" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/wcw-starrcade.png" tvg-chno="186" group-title="Shows",WCW Starrcade in Tokyo Dome
+https://archive.org/download/wcw-starrcade-1992-battle-bowl-the-lethal-lottery-28-12-1992/WCW%20Starrcade%201992%20BattleBowl%20The%20Lethal%20Lottery%2028-12-1992.ia.mp4
+#EXTINF:-1 tvg-id="wcw-superbrawl" tvg-name="WCW SuperBrawl" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/wcw-superbrawl.png" tvg-chno="187" group-title="Shows",WCW SuperBrawl
+https://archive.org/download/wcw-1997-reupload-wwearchives/010.%20SuperBrawl_S07E01_SUPERBRAWL%207.mp4
+#EXTINF:-1 tvg-id="wcw-worldwide" tvg-name="WCW Worldwide" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/wcw-worldwide.png" tvg-chno="188" group-title="Shows",WCW Worldwide
+https://archive.org/download/wcw-wrestling-march-1997-from-worldwide-no-wwe-network-recaps-al-balog-480p-h-264-youtube/WCW%20Wrestling%20March%201997%20from%20Worldwide%20%28no%20WWE%20Network%20recaps%29%20-%20Al%20Balog%20%28480p%2C%20h264%2C%20youtube%29.mp4
+#EXTINF:-1 tvg-id="worldwide-tv" tvg-name="WCW Worldwide" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="189" group-title="Shows",WCW Worldwide
+https://archive.org/download/05-05-05-12-84-4/06-02%20%26%2006-09-84%20%283%29.ia.mp4
+#EXTINF:-1 tvg-id="ve-tv" tvg-name="World Class TV" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/ve-tv.png" tvg-chno="190" group-title="Promotions",World Class TV
+https://archive.org/download/world-class-championship-wrestling-january-9-1987-most/World%20Class%20Championship%20Wrestling-%20January%209%2C%201987%20%28most%29.mp4
+#EXTINF:-1 tvg-id="world-of-sport" tvg-name="World of Sport" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="191" group-title="Promotions",World of Sport
+https://archive.org/download/when-wrestling-was-golden-grapples-grunts-and-grannies/when-wrestling-was-golden-grapples-grunts-and-grannies-timeshift-history-is-ours-steptodown.com.mp4
+#EXTINF:-1 tvg-id="w1-tv" tvg-name="Wrestle 1" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="192" group-title="Promotions",Wrestle 1
+https://archive.org/download/WRESTLE-1.23.09.2019/%2823.09.2019%29%20WRESTLE-1%20Tour%202019%206th%20Anniversary%20-%20Tag%203.ia.mp4
+#EXTINF:-1 tvg-id="wsx" tvg-name="Wrestling Society X" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="193" group-title="Promotions",Wrestling Society X
+https://archive.org/download/wrestling-society-x-complete/Wrestling%20Society%20X%20Episode%2010%20%2B%20WSXtra.mp4
+#EXTINF:-1 tvg-id="wwe" tvg-name="WWE" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/wwe.png" tvg-chno="194" group-title="Promotions",WWE
+https://archive.org/download/WAR2015/S23E14%20Raw%202015.04.06%20720p%20Web-DL%20ecfcheinrich.mp4
+#EXTINF:-1 tvg-id="wwf" tvg-name="World Wrestling Federation" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/wwf.png" tvg-chno="195" group-title="Promotions",World Wrestling Federation
+https://archive.org/download/wwf-wrestling-may-1991/WWF%20Wrestling%20May%201991.mp4
+#EXTINF:-1 tvg-id="wwf-events" tvg-name="WWF PPVs & Events" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="196" group-title="Shows",WWF PPVs & Events
+https://archive.org/download/04.-wwf-backlash-2001/04.%20WWF%20Backlash%20%282001%29.ia.mp4
+#EXTINF:-1 tvg-id="wwf-90-00" tvg-name="WWF 1990-2000" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/wwf-90-00.png" tvg-chno="197" group-title="Shows",WWF 1990-2000
+https://archive.org/download/2005.10.03/2005.01.03.ia.mp4
+#EXTINF:-1 tvg-id="wwf-metal" tvg-name="WWF Metal" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="198" group-title="Shows",WWF Metal
+https://archive.org/download/wwf-1999-complete-collection/1999-12-18%20WWF%20Metal.ia.mp4
+#EXTINF:-1 tvg-id="wwf-ptw" tvg-name="WWF Prime Time Wrestling" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/wwf-ptw.png" tvg-chno="199" group-title="Shows",WWF Prime Time Wrestling
+https://archive.org/download/Prime-Time-Wrestling-Sept-1989/04%20Prime%20Time%20Wrestling%20Sept%201989.mp4
+#EXTINF:-1 tvg-id="wwf-heat" tvg-name="WWF Sunday Night Heat" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/wwf-heat.png" tvg-chno="200" group-title="Shows",WWF Sunday Night Heat
+https://archive.org/download/june-2002-wwe-sunday-night-heat/WWE.Sunday.Night.Heat.06.30.2002.VHSRip.x264-THT.ia.mp4
+#EXTINF:-1 tvg-id="wwf-sow" tvg-name="WWF Superstars of Wrestling" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/wwf-sow.png" tvg-chno="201" group-title="Shows",WWF Superstars of Wrestling
+https://archive.org/download/superstars11087/Superstars%201-10-87.mp4
+#EXTINF:-1 tvg-id="wwf-mania" tvg-name="WWF WrestleMania" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/wwf-mania.png" tvg-chno="202" group-title="Shows",WWF WrestleMania
+https://archive.org/download/hulk_hogan_the_rock_wrestlemania_x_8/Hulk%20Hogan%20vs.%20The%20Rock%20%28WrestleMania%20X8%29.mp4
+#EXTINF:-1 tvg-id="wwf-challenge" tvg-name="WWF Wrestling Challenge" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logos/wwf-challenge.png" tvg-chno="203" group-title="Shows",WWF Wrestling Challenge
+https://archive.org/download/01.02-jun-akiyama-vs.-steve-williams-ajpw-new-year-giant-series-1993-tag-1/06.14%20Bam%20Bam%20Bigelow%2C%20Fatu%20%26%20Samu%20vs.%20Bart%20Gunn%2C%20Billy%20Gunn%20%26%20Tatanka%20WWF%20Wrestling%20Challenge%20%23358.mp4
+#EXTINF:-1 tvg-id="wxw" tvg-name="wXw Westside Xtreme Wrestling" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="204" group-title="Shows",wXw Westside Xtreme Wrestling
+https://archive.org/download/s-45-e-08-2020.03.07-w-xw-16-carat-gold-bandido-vs.-mike-bailey/S45E08%20-%202020.03.07%20-%20wXw%2016%20Carat%20Gold%20-%20Bandido%20vs.%20Mike%20Bailey.mp4
+#EXTINF:-1 tvg-id="xwf" tvg-name="XPW" tvg-logo="https://jhatren927-ai.github.io/slamvision-iptv/logo.png" tvg-chno="205" group-title="Promotions",XPW
+https://archive.org/download/xpw-original-run/Xtreme%20Pro%20Wrestling/2000/2000.07.08%20-%20XPW%20TV%20%2314.mp4
